@@ -30,8 +30,17 @@ export function renderFoodDiaryView(container, ctx) {
   const plannedDish = getPlannedDishForDate(state.data, selectedDate, selectedMealKey);
   const existingEntry = diary[selectedDate]?.[selectedMealKey] || null;
 
-  // Build filtered history list (newest dates first)
+  // Build filtered history list (newest dates first) + global traffic-light counters
   const allDates = Object.keys(diary).sort().reverse();
+  const counts = { green: 0, yellow: 0, orange: 0 };
+  for (const d of allDates) {
+    for (const entry of Object.values(diary[d] || {})) {
+      if (entry?.evaluation?.level && counts[entry.evaluation.level] !== undefined) {
+        counts[entry.evaluation.level] += 1;
+      }
+    }
+  }
+
   const historyDays = allDates
     .map((date) => {
       const mealsMap = diary[date] || {};
@@ -127,6 +136,21 @@ export function renderFoodDiaryView(container, ctx) {
       <section class="stack-sm">
         <div class="row-between">
           <h2 class="card__title">Historial y adherencia</h2>
+        </div>
+
+        <div class="traffic-strip">
+          <div class="traffic-pill" style="background:var(--color-green-bg); color:var(--color-green-text);">
+            <span class="traffic-pill__num">${counts.green}</span>
+            <span class="traffic-pill__lbl">🟢 Equilibradas</span>
+          </div>
+          <div class="traffic-pill" style="background:var(--color-yellow-bg); color:var(--color-yellow-text);">
+            <span class="traffic-pill__num">${counts.yellow}</span>
+            <span class="traffic-pill__lbl">🟡 Aceptables</span>
+          </div>
+          <div class="traffic-pill" style="background:var(--color-orange-bg); color:var(--color-orange-text);">
+            <span class="traffic-pill__num">${counts.orange}</span>
+            <span class="traffic-pill__lbl">🟠 Mejorables</span>
+          </div>
         </div>
 
         <div class="chips" role="tablist" aria-label="Filtrar historial">

@@ -408,3 +408,382 @@
   background: var(--color-border);
   margin: 12px 0;
 }
+
+/* Welcome Identity Picker Screen */
+.welcome-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background:
+    radial-gradient(circle at 12% 14%, rgba(31, 138, 112, 0.16), transparent 42%),
+    radial-gradient(circle at 88% 82%, rgba(242, 140, 82, 0.18), transparent 45%),
+    var(--color-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.welcome-overlay.is-hidden {
+  display: none;
+}
+
+.welcome-card {
+  width: 100%;
+  max-width: 440px;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(14px);
+  border: 1px solid var(--color-border);
+  border-radius: 28px;
+  padding: 28px 22px;
+  box-shadow: 0 18px 46px rgba(20, 50, 40, 0.12);
+  text-align: center;
+  animation: fadeSlideIn 260ms ease;
+}
+
+.welcome-badge {
+  width: 66px;
+  height: 66px;
+  margin: 0 auto 14px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #1F8A70 0%, #2FB896 100%);
+  color: #FFFFFF;
+  display: grid;
+  place-items: center;
+  font-size: 30px;
+  font-weight: 800;
+  box-shadow: 0 10px 24px rgba(31, 138, 112, 0.28);
+}
+
+.welcome-title {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--color-text);
+}
+
+.welcome-sub {
+  margin-top: 6px;
+  font-size: 14px;
+  color: var(--color-text-secondary);
+}
+
+.parent-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.parent-choice {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 14px;
+  border-radius: 20px;
+  border: 2px solid var(--color-border);
+  background: var(--color-surface);
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.parent-choice:hover,
+.parent-choice:focus-visible {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  outline: none;
+}
+
+.parent-choice--javier:hover,
+.parent-choice--javier.is-selected {
+  border-color: #1F8A70;
+  background: linear-gradient(180deg, #FFFFFF 0%, #EFFAF6 100%);
+}
+
+.parent-choice--veronica:hover,
+.parent-choice--veronica.is-selected {
+  border-color: #E87A48;
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFF5EF 100%);
+}
+
+.parent-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 28px;
+  font-weight: 800;
+  color: #FFFFFF;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.parent-avatar--javier {
+  background: linear-gradient(135deg, #1F8A70, #0EA5A4);
+}
+
+.parent-avatar--veronica {
+  background: linear-gradient(135deg, #F28C52, #E05D72);
+}
+
+.parent-choice__name {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.parent-choice__role {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+
+/* Header Active User Chip */
+.user-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 10px 4px 4px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--color-text);
+  box-shadow: var(--shadow-xs);
+  transition: all var(--transition-fast);
+}
+
+.user-chip:hover {
+  border-color: var(--color-primary-border);
+  background: var(--color-primary-soft);
+}
+
+.user-chip__avatar {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  color: #FFFFFF;
+  font-weight: 800;
+}
+
+/* Enhanced Hero Card with Decorative Blobs */
+.card--hero {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+}
+
+.card--hero::before,
+.card--hero::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.11);
+  pointer-events: none;
+}
+
+.card--hero::before {
+  width: 170px;
+  height: 170px;
+  top: -65px;
+  right: -40px;
+}
+
+.card--hero::after {
+  width: 110px;
+  height: 110px;
+  bottom: -45px;
+  left: -30px;
+}
+
+.card--hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Circular SVG Adherence Ring */
+.adherence-layout {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.ring-wrap {
+  position: relative;
+  width: 82px;
+  height: 82px;
+  flex-shrink: 0;
+}
+
+.ring-wrap svg {
+  width: 82px;
+  height: 82px;
+  transform: rotate(-90deg);
+}
+
+.ring-wrap__value {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.05;
+}
+
+.ring-wrap__pct {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.ring-wrap__sub {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+/* 7-day visual dot strip */
+.week-dots {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.week-dot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.week-dot__circle {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+  font-weight: 700;
+  background: var(--color-surface-muted);
+  color: var(--color-text-muted);
+  border: 1px solid var(--color-border);
+}
+
+.week-dot__circle.is-green {
+  background: var(--color-green-bg);
+  color: var(--color-green-text);
+  border-color: #86EFAC;
+}
+
+.week-dot__circle.is-yellow {
+  background: var(--color-yellow-bg);
+  color: var(--color-yellow-text);
+  border-color: #FDE047;
+}
+
+.week-dot__circle.is-orange {
+  background: var(--color-orange-bg);
+  color: var(--color-orange-text);
+  border-color: #FDBA74;
+}
+
+.week-dot__label {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+/* Visual Meal Cards */
+.meal-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 16px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  transition: all var(--transition-fast);
+}
+
+.meal-card.is-done {
+  background: linear-gradient(135deg, #F0FAF6 0%, #FFFFFF 100%);
+  border-color: var(--color-primary-border);
+}
+
+.meal-card__icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.meal-icon--desayuno { background: #FEF3C7; }
+.meal-icon--mediaManana { background: #DCFCE7; }
+.meal-icon--comida { background: #E0F2FE; }
+.meal-icon--merienda { background: #FFEDD5; }
+.meal-icon--cena { background: #EDE9FE; }
+
+.meal-card__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.meal-check-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 2px solid var(--color-border-strong);
+  background: var(--color-surface);
+  display: grid;
+  place-items: center;
+  color: transparent;
+  font-size: 15px;
+  font-weight: 800;
+  flex-shrink: 0;
+  margin-top: 2px;
+  transition: all var(--transition-fast);
+}
+
+.meal-check-btn.is-checked {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #FFFFFF;
+  box-shadow: 0 4px 10px rgba(31, 138, 112, 0.28);
+}
+
+/* Traffic Light Summary Strip */
+.traffic-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.traffic-pill {
+  border-radius: 14px;
+  padding: 10px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.traffic-pill__num {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.traffic-pill__lbl {
+  font-size: 11px;
+  font-weight: 700;
+}
+

@@ -153,8 +153,11 @@ function renderMenuTab(bodyEl, ctx, activeMonth, menu) {
             <article class="card stack-sm" style="padding:14px;">
               <div class="row-between">
                 <div class="row">
-                  <span style="font-size:18px;">${mt.icon}</span>
-                  <strong>${mt.label}</strong>
+                  <div class="meal-card__icon meal-icon--${mt.key}" style="width:36px; height:36px; font-size:17px;">${mt.icon}</div>
+                  <div>
+                    <strong>${mt.label}</strong>
+                    <div class="xs muted">${mt.timeHint}</div>
+                  </div>
                 </div>
                 <button type="button" class="btn btn--ghost btn--sm" data-edit-meal="${mt.key}">✏️ Editar</button>
               </div>

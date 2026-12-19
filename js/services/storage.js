@@ -1,6 +1,7 @@
 const KEYS = {
   GITHUB_CONFIG: 'nayade_github_config_v1',
   ACTIVE_PARENT: 'nayade_active_parent_v1',
+  PARENT_SELECTED: 'nayade_parent_selected_v1',
   DATA_CACHE: 'nayade_data_cache_v1',
   FILE_SHA: 'nayade_github_sha_v1',
   DIRTY_FLAG: 'nayade_dirty_flag_v1',
@@ -47,8 +48,13 @@ export function loadActiveParent() {
   return localStorage.getItem(KEYS.ACTIVE_PARENT) || 'Javier';
 }
 
+export function hasSelectedParent() {
+  return localStorage.getItem(KEYS.PARENT_SELECTED) === 'true';
+}
+
 export function saveActiveParent(parentName) {
   localStorage.setItem(KEYS.ACTIVE_PARENT, parentName);
+  localStorage.setItem(KEYS.PARENT_SELECTED, 'true');
 }
 
 export function loadCachedData() {

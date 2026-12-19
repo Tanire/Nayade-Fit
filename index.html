@@ -38,10 +38,11 @@
         </div>
 
         <div class="header-actions">
-          <div class="parent-switch" role="group" aria-label="Quién registra">
-            <button type="button" class="parent-switch__btn" data-parent="Javier">Javier</button>
-            <button type="button" class="parent-switch__btn" data-parent="Verónica">Verónica</button>
-          </div>
+          <button type="button" class="user-chip" id="header-user-chip" title="Cambiar quién registra">
+            <span class="user-chip__avatar parent-avatar--javier" id="header-user-avatar" aria-hidden="true">J</span>
+            <span id="header-user-name">Javier</span>
+            <span class="xs muted" aria-hidden="true">▾</span>
+          </button>
 
           <button type="button" class="sync-pill" id="header-sync-btn" title="Sincronizar con GitHub">
             <span class="sync-pill__dot" aria-hidden="true"></span>
@@ -112,6 +113,33 @@
         </button>
       </div>
     </nav>
+  </div>
+
+  <!-- Welcome Identity Picker Overlay -->
+  <div class="welcome-overlay is-hidden" id="welcome-overlay" role="dialog" aria-modal="true" aria-labelledby="welcome-title">
+    <div class="welcome-card">
+      <div class="welcome-badge" aria-hidden="true">🌱</div>
+      <h1 class="welcome-title" id="welcome-title">¡Hola! ¿Quién eres?</h1>
+      <p class="welcome-sub">Elige tu perfil para saber quién registra las comidas, la compra y el crecimiento de Nayade.</p>
+
+      <div class="parent-grid">
+        <button type="button" class="parent-choice parent-choice--javier" data-choose-parent="Javier">
+          <span class="parent-avatar parent-avatar--javier" aria-hidden="true">👨</span>
+          <span class="parent-choice__name">Javier</span>
+          <span class="parent-choice__role">Papá</span>
+        </button>
+
+        <button type="button" class="parent-choice parent-choice--veronica" data-choose-parent="Verónica">
+          <span class="parent-avatar parent-avatar--veronica" aria-hidden="true">👩</span>
+          <span class="parent-choice__name">Verónica</span>
+          <span class="parent-choice__role">Mamá</span>
+        </button>
+      </div>
+
+      <p class="xs muted" style="margin-top:18px;">
+        Podrás cambiar de perfil en cualquier momento tocando tu nombre arriba a la derecha.
+      </p>
+    </div>
   </div>
 
   <!-- Reusable Modal -->

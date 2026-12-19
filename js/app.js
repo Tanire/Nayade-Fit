@@ -1,6 +1,7 @@
 import { APP_VERSION, DAYS_OF_WEEK, MEAL_TYPES, escapeHtml } from './config.js';
 import { createDefaultData } from './data/defaultData.js';
 import {
+  hasSelectedParent,
   isDirty,
   isGitHubConfigured,
   loadActiveParent,
@@ -68,14 +69,19 @@ modalBackdrop.addEventListener('click', (e) => {
 });
 
 function refreshHeader() {
-  const parentBtns = document.querySelectorAll('.parent-switch__btn');
-  parentBtns.forEach((btn) => {
-    btn.classList.toggle('is-active', btn.dataset.parent === state.activeParent);
-  });
+  const isVeronica = state.activeParent === 'Verónica';
+  const avatarEl = document.getElementById('header-user-avatar');
+  const nameEl = document.getElementById('header-user-name');
+  if (avatarEl && nameEl) {
+    avatarEl.textContent = isVeronica ? 'V' : 'J';
+    avatarEl.classList.toggle('parent-avatar--veronica', isVeronica);
+    avatarEl.classList.toggle('parent-avatar--javier', !isVeronica);
+    nameEl.textContent = state.activeParent;
+  }
 
   const subtitle = document.getElementById('header-subtitle');
   if (subtitle) {
-    subtitle.textContent = `Registra: ${state.activeParent}`;
+    subtitle.textContent = `Cuidando a ${state.data.profile?.name || 'Nayade'}`;
   }
 
   const syncBtn = document.getElementById('header-sync-btn');
@@ -332,14 +338,35 @@ function renderCurrentView() {
   }
 }
 
-// Header & Navigation Events
-document.querySelectorAll('.parent-switch__btn').forEach((btn) => {
-  btn.addEventListener('click', () => {
-    state.activeParent = btn.dataset.parent;
-    saveActiveParent(state.activeParent);
-    refreshHeader();
-    toast(`Ahora registra: ${state.activeParent}`, 'default');
+// Identity Picker Overlay
+const welcomeOverlay = document.getElementById('welcome-overlay');
+
+function openIdentityPicker() {
+  if (!welcomeOverlay) return;
+  welcomeOverlay.querySelectorAll('[data-choose-parent]').forEach((btn) => {
+    btn.classList.toggle('is-selected', hasSelectedParent() && btn.dataset.chooseParent === state.activeParent);
   });
+  welcomeOverlay.classList.remove('is-hidden');
+}
+
+function closeIdentityPicker() {
+  welcomeOverlay?.classList.add('is-hidden');
+}
+
+welcomeOverlay?.querySelectorAll('[data-choose-parent]').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    state.activeParent = btn.dataset.chooseParent;
+    saveActiveParent(state.activeParent);
+    closeIdentityPicker();
+    refreshHeader();
+    renderCurrentView();
+    toast(`¡Hola, ${state.activeParent}! Todo lo que registres irá a tu nombre.`, 'success');
+  });
+});
+
+// Header & Navigation Events
+document.getElementById('header-user-chip')?.addEventListener('click', () => {
+  openIdentityPicker();
 });
 
 document.getElementById('header-sync-btn')?.addEventListener('click', () => {
@@ -389,6 +416,11 @@ const importedFromMagicLink = applySetupFromHash();
 // Boot
 refreshHeader();
 renderCurrentView();
+
+// Ask "Who are you?" on first launch so each mobile knows whether it's Javier or Verónica
+if (!hasSelectedParent()) {
+  openIdentityPicker();
+}
 
 if (importedFromMagicLink) {
   toast('Conexión con GitHub configurada automáticamente. Descargando datos…', 'success');
