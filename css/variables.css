@@ -1,0 +1,61 @@
+:root {
+  /* Brand & Accent */
+  --color-primary: #1F8A70;
+  --color-primary-dark: #166B56;
+  --color-primary-soft: #E6F5F0;
+  --color-primary-border: #BFE5D8;
+  --color-accent: #F28C52;
+  --color-accent-soft: #FFF3EB;
+
+  /* Neutrals (Light Mode) */
+  --color-bg: #F6FAF8;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F1F5F3;
+  --color-border: #E2EAE6;
+  --color-border-strong: #CBD8D2;
+
+  /* Text */
+  --color-text: #1A2B26;
+  --color-text-secondary: #536861;
+  --color-text-muted: #7C9089;
+
+  /* Semantic / Nutrition Traffic Light */
+  --color-green: #16A34A;
+  --color-green-bg: #DCFCE7;
+  --color-green-text: #14532D;
+
+  --color-yellow: #CA8A04;
+  --color-yellow-bg: #FEF9C3;
+  --color-yellow-text: #713F12;
+
+  --color-orange: #EA580C;
+  --color-orange-bg: #FFEDD5;
+  --color-orange-text: #7C2D12;
+
+  --color-danger: #DC2626;
+  --color-danger-bg: #FEE2E2;
+
+  --color-info: #0284C7;
+  --color-info-bg: #E0F2FE;
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Spacing & Layout */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-full: 9999px;
+
+  --shadow-xs: 0 1px 2px rgba(20, 50, 40, 0.05);
+  --shadow-sm: 0 4px 12px rgba(20, 50, 40, 0.06);
+  --shadow-md: 0 10px 28px rgba(20, 50, 40, 0.10);
+
+  --header-height: 62px;
+  --nav-height: 68px;
+  --max-content-width: 760px;
+
+  --transition-fast: 150ms ease;
+  --transition-base: 220ms ease;
+}

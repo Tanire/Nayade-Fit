@@ -1,0 +1,368 @@
+import { APP_VERSION, DAYS_OF_WEEK, MEAL_TYPES, escapeHtml } from './config.js';
+import { createDefaultData } from './data/defaultData.js';
+import {
+  isDirty,
+  isGitHubConfigured,
+  loadActiveParent,
+  loadCachedData,
+  loadFileSha,
+  loadGitHubConfig,
+  loadLastSyncTime,
+  saveActiveParent,
+  saveCachedData,
+  saveFileSha,
+  saveLastSyncTime,
+  setDirty
+} from './services/storage.js';
+import { pullDataFromGitHub, pushDataToGitHub } from './services/githubSync.js';
+import { renderDashboardView } from './views/dashboard.js';
+import { renderMenuShoppingView, setMenuShoppingSubTab } from './views/menuShopping.js';
+import { renderFoodDiaryView } from './views/foodDiary.js';
+import { renderGrowthView } from './views/growth.js';
+import { renderSettingsView } from './views/settings.js';
+
+const state = {
+  route: 'dashboard',
+  activeParent: loadActiveParent(),
+  data: loadCachedData() || createDefaultData(loadActiveParent()),
+  sha: loadFileSha(),
+  dirty: isDirty(),
+  syncStatus: isGitHubConfigured() ? (isDirty() ? 'dirty' : 'synced') : 'local',
+  lastSyncAt: loadLastSyncTime()
+};
+
+// Persist initial default data if local cache was empty
+saveCachedData(state.data);
+
+const viewEl = document.getElementById('app-view');
+const modalBackdrop = document.getElementById('app-modal');
+const modalContent = document.getElementById('app-modal-content');
+const toastContainer = document.getElementById('toast-container');
+
+function toast(message, type = 'default') {
+  const el = document.createElement('div');
+  el.className = `toast ${type !== 'default' ? `toast--${type}` : ''}`;
+  el.textContent = message;
+  toastContainer.appendChild(el);
+  setTimeout(() => {
+    el.remove();
+  }, 3400);
+}
+
+function openModal(html, onMount) {
+  modalContent.innerHTML = html;
+  modalBackdrop.classList.remove('is-hidden');
+  if (typeof onMount === 'function') {
+    onMount(modalContent, closeModal);
+  }
+}
+
+function closeModal() {
+  modalBackdrop.classList.add('is-hidden');
+  modalContent.innerHTML = '';
+}
+
+modalBackdrop.addEventListener('click', (e) => {
+  if (e.target === modalBackdrop) closeModal();
+});
+
+function refreshHeader() {
+  const parentBtns = document.querySelectorAll('.parent-switch__btn');
+  parentBtns.forEach((btn) => {
+    btn.classList.toggle('is-active', btn.dataset.parent === state.activeParent);
+  });
+
+  const subtitle = document.getElementById('header-subtitle');
+  if (subtitle) {
+    subtitle.textContent = `Registra: ${state.activeParent}`;
+  }
+
+  const syncBtn = document.getElementById('header-sync-btn');
+  const syncLabel = document.getElementById('header-sync-label');
+  if (syncBtn && syncLabel) {
+    syncBtn.classList.remove('is-synced', 'is-dirty', 'is-syncing', 'is-error');
+    const configured = isGitHubConfigured();
+    if (!configured) {
+      syncLabel.textContent = 'Local';
+    } else if (state.syncStatus === 'syncing') {
+      syncBtn.classList.add('is-syncing');
+      syncLabel.textContent = 'Sync…';
+    } else if (state.syncStatus === 'error') {
+      syncBtn.classList.add('is-error');
+      syncLabel.textContent = 'Error';
+    } else if (state.dirty) {
+      syncBtn.classList.add('is-dirty');
+      syncLabel.textContent = 'Pendiente';
+    } else {
+      syncBtn.classList.add('is-synced');
+      syncLabel.textContent = 'Sync';
+    }
+  }
+}
+
+function setActiveRoute(route, opts = {}) {
+  state.route = route;
+  if (route === 'menu' && opts.subTab) {
+    setMenuShoppingSubTab(opts.subTab);
+  }
+  document.querySelectorAll('.nav-item').forEach((item) => {
+    item.classList.toggle('is-active', item.dataset.route === route);
+  });
+  renderCurrentView();
+  window.scrollTo({ top: 0, behavior: 'instant' });
+}
+
+async function updateData(mutatorFn, { silentSync = false } = {}) {
+  mutatorFn(state.data);
+  state.data.meta = {
+    lastUpdatedAt: new Date().toISOString(),
+    lastUpdatedBy: state.activeParent,
+    appVersion: APP_VERSION
+  };
+  saveCachedData(state.data);
+  state.dirty = true;
+  setDirty(true);
+  state.syncStatus = isGitHubConfigured() ? 'dirty' : 'local';
+  refreshHeader();
+  renderCurrentView();
+
+  const gh = loadGitHubConfig();
+  if (isGitHubConfigured(gh) && gh.autoSync) {
+    await pushChanges({ silent: silentSync });
+  }
+}
+
+async function replaceAllData(newData) {
+  state.data = newData;
+  state.data.meta = {
+    ...(newData.meta || {}),
+    lastUpdatedAt: new Date().toISOString(),
+    lastUpdatedBy: state.activeParent,
+    appVersion: APP_VERSION
+  };
+  saveCachedData(state.data);
+  state.dirty = true;
+  setDirty(true);
+  refreshHeader();
+  renderCurrentView();
+}
+
+async function pullChanges({ silent = false } = {}) {
+  const gh = loadGitHubConfig();
+  if (!isGitHubConfigured(gh)) {
+    if (!silent) toast('Configura GitHub en Ajustes para sincronizar.', 'error');
+    return false;
+  }
+
+  state.syncStatus = 'syncing';
+  refreshHeader();
+
+  try {
+    const res = await pullDataFromGitHub(gh);
+    if (res.notFound) {
+      state.syncStatus = 'dirty';
+      refreshHeader();
+      if (!silent) toast('El archivo aún no existe en GitHub. Sube tus datos con Push.', 'default');
+      return false;
+    }
+    state.data = res.data;
+    state.sha = res.sha;
+    state.dirty = false;
+    state.syncStatus = 'synced';
+    state.lastSyncAt = new Date().toISOString();
+
+    saveCachedData(state.data);
+    saveFileSha(state.sha);
+    setDirty(false);
+    saveLastSyncTime(state.lastSyncAt);
+
+    refreshHeader();
+    renderCurrentView();
+    if (!silent) {
+      toast(`Datos descargados (último cambio: ${state.data.meta?.lastUpdatedBy || '—'}).`, 'success');
+    }
+    return true;
+  } catch (err) {
+    state.syncStatus = 'error';
+    refreshHeader();
+    if (!silent) toast(err.message, 'error');
+    return false;
+  }
+}
+
+async function pushChanges({ silent = false, force = false } = {}) {
+  const gh = loadGitHubConfig();
+  if (!isGitHubConfigured(gh)) {
+    if (!silent) toast('Configura GitHub en Ajustes para sincronizar.', 'error');
+    return false;
+  }
+
+  state.syncStatus = 'syncing';
+  refreshHeader();
+
+  try {
+    let targetSha = state.sha;
+    if (force) {
+      const latest = await pullDataFromGitHub(gh);
+      targetSha = latest.sha || null;
+    }
+
+    const res = await pushDataToGitHub(gh, state.data, targetSha, state.activeParent);
+    state.sha = res.sha;
+    state.dirty = false;
+    state.syncStatus = 'synced';
+    state.lastSyncAt = new Date().toISOString();
+
+    saveFileSha(state.sha);
+    setDirty(false);
+    saveLastSyncTime(state.lastSyncAt);
+
+    refreshHeader();
+    if (state.route === 'settings' || state.route === 'dashboard') {
+      renderCurrentView();
+    }
+    if (!silent) toast('Cambios sincronizados en GitHub.', 'success');
+    return true;
+  } catch (err) {
+    state.syncStatus = 'error';
+    refreshHeader();
+    if (!silent) toast(err.message, 'error');
+    return false;
+  }
+}
+
+async function syncNow() {
+  if (!isGitHubConfigured()) {
+    setActiveRoute('settings');
+    toast('Configura primero tu repositorio privado de GitHub.', 'default');
+    return;
+  }
+  if (state.dirty) {
+    await pushChanges();
+  } else {
+    await pullChanges();
+  }
+}
+
+function printMonthlyMenu(monthKey) {
+  const printEl = document.getElementById('print-container');
+  const keys = Object.keys(state.data.menus || {}).sort().reverse();
+  const targetKey = monthKey || state.data.shoppingList?.selectedMonth || keys[0];
+  const menu = state.data.menus?.[targetKey];
+
+  if (!menu) {
+    toast('No hay ningún menú cargado para imprimir.', 'error');
+    return;
+  }
+
+  printEl.innerHTML = `
+    <div style="margin-bottom:14px;">
+      <h1 style="font-size:18pt;margin:0;">${escapeHtml(menu.title || `Menú ${targetKey}`)}</h1>
+      <p style="font-size:10pt;color:#444;margin:4px 0 0;">Nayade Salud · Generado el ${new Date().toLocaleDateString('es-ES')}</p>
+    </div>
+    ${(menu.weeks || [])
+      .map(
+        (week) => `
+      <div class="print-menu-week">
+        <h2 style="font-size:13pt;margin:0 0 6px;">Semana ${week.weekNumber}</h2>
+        <table class="print-menu-table">
+          <thead>
+            <tr>
+              <th style="width:12%;">Día</th>
+              ${MEAL_TYPES.map((m) => `<th>${escapeHtml(m.label)}</th>`).join('')}
+            </tr>
+          </thead>
+          <tbody>
+            ${DAYS_OF_WEEK.map((day) => {
+              const dayMeals = week.days?.[day.key] || {};
+              return `
+                <tr>
+                  <td><strong>${escapeHtml(day.label)}</strong></td>
+                  ${MEAL_TYPES.map((m) => `<td>${escapeHtml(dayMeals[m.key]?.dish || '—')}</td>`).join('')}
+                </tr>
+              `;
+            }).join('')}
+          </tbody>
+        </table>
+      </div>
+    `
+      )
+      .join('')}
+  `;
+
+  window.print();
+}
+
+const actions = {
+  navigate: setActiveRoute,
+  rerender: () => renderCurrentView(),
+  refreshHeader,
+  toast,
+  openModal,
+  closeModal,
+  updateData,
+  replaceAllData,
+  syncNow,
+  forcePull: () => pullChanges({ silent: false }),
+  forcePush: () => pushChanges({ silent: false, force: true }),
+  printMonthlyMenu
+};
+
+function renderCurrentView() {
+  const ctx = { state, actions };
+  switch (state.route) {
+    case 'dashboard':
+      renderDashboardView(viewEl, ctx);
+      break;
+    case 'menu':
+      renderMenuShoppingView(viewEl, ctx);
+      break;
+    case 'diary':
+      renderFoodDiaryView(viewEl, ctx);
+      break;
+    case 'growth':
+      renderGrowthView(viewEl, ctx);
+      break;
+    case 'settings':
+      renderSettingsView(viewEl, ctx);
+      break;
+    default:
+      renderDashboardView(viewEl, ctx);
+  }
+}
+
+// Header & Navigation Events
+document.querySelectorAll('.parent-switch__btn').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    state.activeParent = btn.dataset.parent;
+    saveActiveParent(state.activeParent);
+    refreshHeader();
+    toast(`Ahora registra: ${state.activeParent}`, 'default');
+  });
+});
+
+document.getElementById('header-sync-btn')?.addEventListener('click', () => {
+  syncNow();
+});
+
+document.querySelectorAll('.nav-item').forEach((item) => {
+  item.addEventListener('click', () => {
+    setActiveRoute(item.dataset.route);
+  });
+});
+
+// Service Worker registration
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  });
+}
+
+// Boot
+refreshHeader();
+renderCurrentView();
+
+// Auto-pull on startup if GitHub is configured and there are no unsaved local changes
+if (isGitHubConfigured() && !state.dirty) {
+  pullChanges({ silent: true });
+}

@@ -1,0 +1,59 @@
+/* Print-only clean monthly menu layout */
+.print-only {
+  display: none;
+}
+
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    font-size: 11pt;
+  }
+
+  .app-header,
+  .bottom-nav,
+  .toast-container,
+  .modal-backdrop,
+  .no-print {
+    display: none !important;
+  }
+
+  .app-main {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-menu-week {
+    page-break-after: always;
+    margin-bottom: 20px;
+  }
+
+  .print-menu-week:last-child {
+    page-break-after: auto;
+  }
+
+  .print-menu-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+    font-size: 9.5pt;
+  }
+
+  .print-menu-table th,
+  .print-menu-table td {
+    border: 1px solid #999999;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  .print-menu-table th {
+    background: #EFEFEF !important;
+    font-weight: 700;
+  }
+}
