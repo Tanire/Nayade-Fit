@@ -84,6 +84,7 @@ export function renderSettingsView(container, ctx) {
           <div class="row-wrap" style="margin-top:6px;">
             <button type="submit" class="btn btn--primary">Guardar conexión</button>
             <button type="button" class="btn btn--secondary" id="btn-test-gh">Probar conexión</button>
+            <button type="button" class="btn btn--ghost btn--sm" id="btn-share-setup" ${!configured ? 'disabled' : ''}>🔗 Copiar enlace para el otro móvil</button>
           </div>
           <div id="gh-test-result" class="small"></div>
         </form>
@@ -191,6 +192,21 @@ export function renderSettingsView(container, ctx) {
       actions.refreshHeader();
     } catch (err) {
       out.innerHTML = `<span style="color:var(--color-danger);">❌ ${escapeHtml(err.message)}</span>`;
+    }
+  });
+
+  // Share quick setup link (#setup=...)
+  container.querySelector('#btn-share-setup')?.addEventListener('click', async () => {
+    const cfg = loadGitHubConfig();
+    if (!isGitHubConfigured(cfg)) return;
+    const encoded = btoa(JSON.stringify(cfg));
+    const baseUrl = `${window.location.origin}${window.location.pathname}`;
+    const magicUrl = `${baseUrl}#setup=${encodeURIComponent(encoded)}`;
+    try {
+      await navigator.clipboard.writeText(magicUrl);
+      actions.toast('Enlace privado copiado. Envíaselo al otro móvil (se borrará de la URL al abrirlo).', 'success');
+    } catch {
+      window.prompt('Copia este enlace privado para el otro móvil:', magicUrl);
     }
   });
 

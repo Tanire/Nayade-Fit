@@ -8,8 +8,8 @@ const KEYS = {
 };
 
 export const DEFAULT_GITHUB_CONFIG = {
-  owner: '',
-  repo: '',
+  owner: 'Tanire',
+  repo: 'Nayade-Fit',
   branch: 'main',
   path: 'data/nayade_data.json',
   token: '',

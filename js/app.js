@@ -11,6 +11,7 @@ import {
   saveActiveParent,
   saveCachedData,
   saveFileSha,
+  saveGitHubConfig,
   saveLastSyncTime,
   setDirty
 } from './services/storage.js';
@@ -358,11 +359,41 @@ if ('serviceWorker' in navigator) {
   });
 }
 
+// Handle one-tap magic setup link (#setup=<base64json>) and strip it from URL immediately
+function applySetupFromHash() {
+  const hash = window.location.hash || '';
+  if (!hash.startsWith('#setup=')) return false;
+  try {
+    const encoded = decodeURIComponent(hash.slice('#setup='.length));
+    const parsed = JSON.parse(atob(encoded));
+    if (parsed && parsed.owner && parsed.repo && parsed.token) {
+      saveGitHubConfig({
+        owner: parsed.owner,
+        repo: parsed.repo,
+        branch: parsed.branch || 'main',
+        path: parsed.path || 'data/nayade_data.json',
+        token: parsed.token,
+        autoSync: parsed.autoSync !== false
+      });
+      history.replaceState(null, '', window.location.pathname + window.location.search);
+      return true;
+    }
+  } catch {
+    // Ignore malformed hash
+  }
+  return false;
+}
+
+const importedFromMagicLink = applySetupFromHash();
+
 // Boot
 refreshHeader();
 renderCurrentView();
 
-// Auto-pull on startup if GitHub is configured and there are no unsaved local changes
-if (isGitHubConfigured() && !state.dirty) {
+if (importedFromMagicLink) {
+  toast('Conexión con GitHub configurada automáticamente. Descargando datos…', 'success');
+  pullChanges({ silent: false });
+} else if (isGitHubConfigured() && !state.dirty) {
+  // Auto-pull on startup if GitHub is configured and there are no unsaved local changes
   pullChanges({ silent: true });
 }
