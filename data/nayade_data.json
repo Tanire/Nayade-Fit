@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "meta": {
-    "lastUpdatedAt": "2026-12-19T10:06:26.215Z",
+    "lastUpdatedAt": "2026-12-19T10:46:28.817Z",
     "lastUpdatedBy": "Javier",
     "appVersion": "1.0.0"
   },
@@ -2868,7 +2868,26 @@
     "checkedAutoItems": {},
     "manualItems": []
   },
-  "foodDiary": {},
+  "foodDiary": {
+    "2026-12-18": {
+      "cena": {
+        "followedMenu": false,
+        "plannedDish": "Lubina o dorada al horno con espárragos verdes y boniato",
+        "actualFood": "Pizza",
+        "evaluation": {
+          "level": "yellow",
+          "label": "Aceptable",
+          "emoji": "🟡",
+          "score": 62,
+          "feedback": "Opción aceptable. Añadir una ración de fruta entera o verdura fresca la haría aún más completa.",
+          "tags": []
+        },
+        "notes": "",
+        "loggedBy": "Javier",
+        "loggedAt": "2026-12-19T10:46:28.817Z"
+      }
+    }
+  },
   "growthRecords": [
     {
       "id": "gr_20261219",
