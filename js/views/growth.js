@@ -86,7 +86,7 @@ export function renderGrowthView(container, ctx) {
       <section class="card stack-sm">
         <h2 class="card__title">Añadir nueva medición</h2>
         <form id="growth-form" class="stack-sm">
-          <div class="grid-3">
+          <div class="grid-form-3">
             <label class="field">
               <span class="field__label">Fecha</span>
               <input class="input" type="date" name="date" value="${getTodayIso()}" required />

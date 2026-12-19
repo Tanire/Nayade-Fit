@@ -1,4 +1,4 @@
-const CACHE_NAME = 'nayade-salud-v2';
+const CACHE_NAME = 'nayade-salud-v3';
 
 const APP_SHELL_ASSETS = [
   './',
