@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "meta": {
-    "lastUpdatedAt": "2026-12-19T10:47:25.666Z",
+    "lastUpdatedAt": "2026-12-19T10:48:46.270Z",
     "lastUpdatedBy": "Javier",
     "appVersion": "1.0.0"
   },
@@ -2901,6 +2901,24 @@
         "notes": "",
         "loggedBy": "Javier",
         "loggedAt": "2026-12-19T10:47:25.666Z"
+      }
+    },
+    "2026-12-19": {
+      "desayuno": {
+        "followedMenu": false,
+        "plannedDish": "Tostada integral con huevo revuelto, tomate cherry y leche",
+        "actualFood": "2 tortitas",
+        "evaluation": {
+          "level": "yellow",
+          "label": "Aceptable",
+          "emoji": "🟡",
+          "score": 62,
+          "feedback": "Opción aceptable. Añadir una ración de fruta entera o verdura fresca la haría aún más completa.",
+          "tags": []
+        },
+        "notes": "",
+        "loggedBy": "Javier",
+        "loggedAt": "2026-12-19T10:48:46.270Z"
       }
     }
   },
