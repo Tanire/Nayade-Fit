@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "meta": {
-    "lastUpdatedAt": "2026-12-19T10:48:46.270Z",
+    "lastUpdatedAt": "2026-12-20T08:52:22.790Z",
     "lastUpdatedBy": "Javier",
     "appVersion": "1.0.0"
   },
@@ -2919,6 +2919,27 @@
         "notes": "",
         "loggedBy": "Javier",
         "loggedAt": "2026-12-19T10:48:46.270Z"
+      }
+    },
+    "2026-12-20": {
+      "desayuno": {
+        "followedMenu": true,
+        "plannedDish": "Tortitas caseras de avena y plátano con yogur natural",
+        "actualFood": "Tortitas caseras de avena y plátano con yogur natural",
+        "evaluation": {
+          "level": "green",
+          "label": "Muy equilibrado",
+          "emoji": "🟢",
+          "score": 100,
+          "feedback": "¡Genial! Cumplió el menú saludable previsto con alimentos de calidad.",
+          "tags": [
+            "fruta",
+            "integral_saludable"
+          ]
+        },
+        "notes": "",
+        "loggedBy": "Javier",
+        "loggedAt": "2026-12-20T08:52:22.790Z"
       }
     }
   },
