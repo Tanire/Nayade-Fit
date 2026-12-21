@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "meta": {
-    "lastUpdatedAt": "2026-12-21T17:28:27.821Z",
+    "lastUpdatedAt": "2026-12-21T21:01:57.170Z",
     "lastUpdatedBy": "Javier",
     "appVersion": "1.0.0"
   },
@@ -2961,6 +2961,25 @@
         "notes": "",
         "loggedBy": "Javier",
         "loggedAt": "2026-12-21T17:28:27.821Z"
+      },
+      "merienda": {
+        "followedMenu": true,
+        "plannedDish": "Yogur natural sin azúcar con plátano",
+        "actualFood": "Yogur natural sin azúcar con plátano",
+        "evaluation": {
+          "level": "green",
+          "label": "Muy equilibrado",
+          "emoji": "🟢",
+          "score": 100,
+          "feedback": "¡Genial! Cumplió el menú saludable previsto con alimentos de calidad.",
+          "tags": [
+            "fruta",
+            "integral_saludable"
+          ]
+        },
+        "notes": "",
+        "loggedBy": "Javier",
+        "loggedAt": "2026-12-21T21:01:57.170Z"
       }
     }
   },
