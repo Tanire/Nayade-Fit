@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "meta": {
-    "lastUpdatedAt": "2026-12-21T22:30:44.389Z",
+    "lastUpdatedAt": "2026-12-22T06:38:37.782Z",
     "lastUpdatedBy": "Javier",
     "appVersion": "1.0.0"
   },
@@ -2999,6 +2999,27 @@
         "notes": "",
         "loggedBy": "Javier",
         "loggedAt": "2026-12-21T22:30:44.389Z"
+      }
+    },
+    "2026-12-22": {
+      "desayuno": {
+        "followedMenu": true,
+        "plannedDish": "Yogur natural con copos de avena y fresas o kiwi",
+        "actualFood": "Yogur natural con copos de avena y fresas o kiwi",
+        "evaluation": {
+          "level": "green",
+          "label": "Muy equilibrado",
+          "emoji": "🟢",
+          "score": 100,
+          "feedback": "¡Genial! Cumplió el menú saludable previsto con alimentos de calidad.",
+          "tags": [
+            "fruta",
+            "integral_saludable"
+          ]
+        },
+        "notes": "",
+        "loggedBy": "Javier",
+        "loggedAt": "2026-12-22T06:38:37.782Z"
       }
     }
   },
