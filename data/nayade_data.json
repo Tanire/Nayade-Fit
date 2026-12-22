@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "meta": {
-    "lastUpdatedAt": "2026-12-22T06:38:37.782Z",
+    "lastUpdatedAt": "2026-12-22T06:38:54.754Z",
     "lastUpdatedBy": "Javier",
     "appVersion": "1.0.0"
   },
@@ -3002,24 +3002,23 @@
       }
     },
     "2026-12-22": {
-      "desayuno": {
-        "followedMenu": true,
-        "plannedDish": "Yogur natural con copos de avena y fresas o kiwi",
-        "actualFood": "Yogur natural con copos de avena y fresas o kiwi",
+      "comida": {
+        "followedMenu": false,
+        "plannedDish": "Pechuga de pollo a la plancha con arroz integral y pimientos asados",
+        "actualFood": "Platano",
         "evaluation": {
           "level": "green",
           "label": "Muy equilibrado",
           "emoji": "🟢",
-          "score": 100,
-          "feedback": "¡Genial! Cumplió el menú saludable previsto con alimentos de calidad.",
+          "score": 80,
+          "feedback": "¡Muy buena elección! Combina alimentos frescos y equilibrados para su crecimiento.",
           "tags": [
-            "fruta",
-            "integral_saludable"
+            "fruta"
           ]
         },
         "notes": "",
         "loggedBy": "Javier",
-        "loggedAt": "2026-12-22T06:38:37.782Z"
+        "loggedAt": "2026-12-22T06:38:54.754Z"
       }
     }
   },
