@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "meta": {
-    "lastUpdatedAt": "2026-12-22T06:38:54.754Z",
+    "lastUpdatedAt": "2026-12-22T18:36:58.836Z",
     "lastUpdatedBy": "Javier",
     "appVersion": "1.0.0"
   },
@@ -3019,6 +3019,24 @@
         "notes": "",
         "loggedBy": "Javier",
         "loggedAt": "2026-12-22T06:38:54.754Z"
+      },
+      "desayuno": {
+        "followedMenu": false,
+        "plannedDish": "Yogur natural con copos de avena y fresas o kiwi",
+        "actualFood": "Platano",
+        "evaluation": {
+          "level": "green",
+          "label": "Muy equilibrado",
+          "emoji": "🟢",
+          "score": 80,
+          "feedback": "¡Muy buena elección! Combina alimentos frescos y equilibrados para su crecimiento.",
+          "tags": [
+            "fruta"
+          ]
+        },
+        "notes": "",
+        "loggedBy": "Javier",
+        "loggedAt": "2026-12-22T18:36:58.836Z"
       }
     }
   },
