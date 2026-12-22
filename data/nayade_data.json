@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "meta": {
-    "lastUpdatedAt": "2026-12-22T18:36:58.836Z",
+    "lastUpdatedAt": "2026-12-22T18:37:08.984Z",
     "lastUpdatedBy": "Javier",
     "appVersion": "1.0.0"
   },
@@ -3003,22 +3003,24 @@
     },
     "2026-12-22": {
       "comida": {
-        "followedMenu": false,
+        "followedMenu": true,
         "plannedDish": "Pechuga de pollo a la plancha con arroz integral y pimientos asados",
-        "actualFood": "Platano",
+        "actualFood": "Pechuga de pollo a la plancha con arroz integral y pimientos asados",
         "evaluation": {
           "level": "green",
           "label": "Muy equilibrado",
           "emoji": "🟢",
-          "score": 80,
-          "feedback": "¡Muy buena elección! Combina alimentos frescos y equilibrados para su crecimiento.",
+          "score": 100,
+          "feedback": "¡Genial! Cumplió el menú saludable previsto con alimentos de calidad.",
           "tags": [
-            "fruta"
+            "verdura",
+            "proteina_calidad",
+            "integral_saludable"
           ]
         },
         "notes": "",
         "loggedBy": "Javier",
-        "loggedAt": "2026-12-22T06:38:54.754Z"
+        "loggedAt": "2026-12-22T18:37:08.984Z"
       },
       "desayuno": {
         "followedMenu": false,
