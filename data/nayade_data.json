@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1",
   "meta": {
-    "lastUpdatedAt": "2026-12-23T16:58:42.361Z",
+    "lastUpdatedAt": "2026-12-23T16:59:05.858Z",
     "lastUpdatedBy": "Javier",
     "appVersion": "0.02.05"
   },
@@ -3459,5 +3459,25 @@
       "loggedAt": "2026-12-19T10:05:37.985Z"
     }
   ],
-  "sportLogs": []
+  "sportLogs": [
+    {
+      "id": "sp_1798045145857",
+      "date": "2026-12-23",
+      "activityKey": "andar",
+      "activityName": "Andar / Paseo",
+      "durationMin": 90,
+      "intensity": "low",
+      "caloriesEst": 223,
+      "points": 72,
+      "evaluation": {
+        "level": "green",
+        "emoji": "🟢",
+        "label": "¡Súper activa!",
+        "feedback": "Gran sesión de Andar / Paseo (90 min). Suma 72 puntos de movimiento y ayuda a cumplir el objetivo diario de 60 min."
+      },
+      "notes": "",
+      "loggedBy": "Javier",
+      "loggedAt": "2026-12-23T16:59:05.858Z"
+    }
+  ]
 }
