@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1",
   "meta": {
-    "lastUpdatedAt": "2026-12-23T16:58:20.689Z",
+    "lastUpdatedAt": "2026-12-23T16:58:42.361Z",
     "lastUpdatedBy": "Javier",
     "appVersion": "0.02.05"
   },
@@ -3423,6 +3423,28 @@
         "notes": "",
         "loggedBy": "Javier",
         "loggedAt": "2026-12-22T18:36:58.836Z"
+      }
+    },
+    "2026-12-23": {
+      "comida": {
+        "followedMenu": true,
+        "plannedDish": "Garbanzos con espinacas",
+        "actualFood": "Garbanzos con espinacas",
+        "evaluation": {
+          "level": "green",
+          "label": "Muy equilibrado",
+          "emoji": "🟢",
+          "score": 100,
+          "feedback": "¡Genial! Cumplió el menú saludable previsto con alimentos de calidad.",
+          "tags": [
+            "fruta",
+            "verdura",
+            "proteina_calidad"
+          ]
+        },
+        "notes": "",
+        "loggedBy": "Javier",
+        "loggedAt": "2026-12-23T16:58:42.361Z"
       }
     }
   },
