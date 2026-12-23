@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1",
   "meta": {
-    "lastUpdatedAt": "2026-12-23T14:34:18.830Z",
+    "lastUpdatedAt": "2026-12-23T16:58:20.689Z",
     "lastUpdatedBy": "Javier",
     "appVersion": "0.02.05"
   },
@@ -21,7 +21,7 @@
     "2026-12": {
       "title": "Menú Variado 30 Días (2026-12)",
       "updatedBy": "Javier",
-      "updatedAt": "2026-12-23T14:34:18.834Z",
+      "updatedAt": "2026-12-23T16:58:20.689Z",
       "weeks": [
         {
           "weekNumber": 1,
@@ -2426,7 +2426,7 @@
                 ]
               },
               "comida": {
-                "dish": "Contramuslo de pollo al horno (sin piel) con berenjena y patata asada + 1 manzana",
+                "dish": "Garbanzos con espinacas",
                 "ingredients": [
                   {
                     "name": "Contramuslo de pollo sin piel",
