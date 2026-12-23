@@ -1,4 +1,4 @@
-const CACHE_NAME = 'nayade-salud-v3';
+const CACHE_NAME = 'nayade-salud-v4';
 
 const APP_SHELL_ASSETS = [
   './',
@@ -15,10 +15,12 @@ const APP_SHELL_ASSETS = [
   './js/utils/calculations.js',
   './js/utils/mealEvaluator.js',
   './js/utils/shoppingHelper.js',
+  './js/utils/sportEvaluator.js',
   './js/data/defaultData.js',
   './js/views/dashboard.js',
   './js/views/menuShopping.js',
   './js/views/foodDiary.js',
+  './js/views/sport.js',
   './js/views/growth.js',
   './js/views/settings.js',
   './icons/icon-192.png',

@@ -4,16 +4,16 @@ import {
   SHOPPING_CATEGORIES,
   escapeHtml,
   getCurrentMonthKey,
-  getDayKeyFromDate,
-  getTodayIso,
-  getWeekNumberFromDate
+  getMenuSlotForDate,
+  getTodayIso
 } from '../config.js';
 import { createMediterraneanMenuTemplate } from '../data/defaultData.js';
 import { buildShoppingGroups } from '../utils/shoppingHelper.js';
 
+const initialSlot = getMenuSlotForDate(getTodayIso());
 let activeSubTab = 'menu';
-let selectedWeek = getWeekNumberFromDate(getTodayIso());
-let selectedDay = getDayKeyFromDate(getTodayIso());
+let selectedWeek = initialSlot.weekNumber;
+let selectedDay = initialSlot.dayKey;
 
 export function setMenuShoppingSubTab(tab) {
   if (tab === 'menu' || tab === 'shopping') {
@@ -56,6 +56,7 @@ export function renderMenuShoppingView(container, ctx) {
             </select>
           </div>
           <div class="row-wrap">
+            <button type="button" class="btn btn--secondary btn--sm" id="btn-apply-30d-menu" title="Cargar el menú variado de 30 días sin repetir semanas">✨ Menú 30 días</button>
             <button type="button" class="btn btn--secondary btn--sm" id="btn-new-month">+ Nuevo mes</button>
             <button type="button" class="btn btn--secondary btn--sm" id="btn-import-menu">📥 Importar JSON</button>
           </div>
@@ -97,6 +98,16 @@ export function renderMenuShoppingView(container, ctx) {
     actions.printMonthlyMenu(activeMonth);
   });
 
+  // Apply 30-day non-repeating menu to active month
+  container.querySelector('#btn-apply-30d-menu')?.addEventListener('click', async () => {
+    if (!confirm(`¿Cargar el menú variado de 30 días sin repeticiones en "${activeMonth}"?`)) return;
+    await actions.updateData((draft) => {
+      if (!draft.menus) draft.menus = {};
+      draft.menus[activeMonth] = createMediterraneanMenuTemplate(activeMonth, state.activeParent);
+    });
+    actions.toast('Menú variado de 30 días aplicado ✨', 'success');
+  });
+
   // New month modal
   container.querySelector('#btn-new-month')?.addEventListener('click', () => {
     openNewMonthModal(ctx);
@@ -121,27 +132,41 @@ export function renderMenuShoppingView(container, ctx) {
 }
 
 function renderMenuTab(bodyEl, ctx, activeMonth, menu) {
-  const weekObj = (menu.weeks || []).find((w) => w.weekNumber === selectedWeek) || menu.weeks?.[0];
+  const weeks = menu.weeks || [];
+  const weekObj = weeks.find((w) => w.weekNumber === selectedWeek) || weeks[0];
+  if (weekObj && weekObj.weekNumber !== selectedWeek) {
+    selectedWeek = weekObj.weekNumber;
+  }
+
+  const availableDays = DAYS_OF_WEEK.filter((d) => Boolean(weekObj?.days?.[d.key]));
+  const daysToShow = availableDays.length > 0 ? availableDays : DAYS_OF_WEEK;
+  if (!daysToShow.some((d) => d.key === selectedDay)) {
+    selectedDay = daysToShow[0].key;
+  }
+
   const dayMeals = weekObj?.days?.[selectedDay] || {};
 
   bodyEl.innerHTML = `
     <div class="stack">
       <!-- Week Selector -->
       <div class="chips" role="tablist" aria-label="Semanas">
-        ${[1, 2, 3, 4]
-          .map(
-            (w) =>
-              `<button type="button" class="chip ${selectedWeek === w ? 'is-active' : ''}" data-week="${w}">Semana ${w}</button>`
-          )
+        ${weeks
+          .map((w) => {
+            const label = w.weekNumber === 5 ? 'Cierre (29–30)' : `Semana ${w.weekNumber}`;
+            return `<button type="button" class="chip ${selectedWeek === w.weekNumber ? 'is-active' : ''}" data-week="${w.weekNumber}">${label}</button>`;
+          })
           .join('')}
       </div>
 
       <!-- Day Selector -->
       <div class="chips" role="tablist" aria-label="Días de la semana">
-        ${DAYS_OF_WEEK.map(
-          (d) =>
-            `<button type="button" class="chip ${selectedDay === d.key ? 'is-active' : ''}" data-day="${d.key}">${d.short}</button>`
-        ).join('')}
+        ${daysToShow
+          .map((d, idx) => {
+            const dayNum = (weekObj.weekNumber - 1) * 7 + idx + 1;
+            const chipText = weekObj.weekNumber === 5 ? `Día ${dayNum}` : `D${dayNum} · ${d.short}`;
+            return `<button type="button" class="chip ${selectedDay === d.key ? 'is-active' : ''}" data-day="${d.key}">${chipText}</button>`;
+          })
+          .join('')}
       </div>
 
       <!-- 5 Meals -->
@@ -227,11 +252,11 @@ function renderShoppingTab(bodyEl, ctx, activeMonth, menu) {
           <span class="badge badge--primary">${checkedItems}/${totalItems} comprados</span>
         </div>
         <div class="chips">
-          ${[1, 2, 3, 4]
-            .map(
-              (w) =>
-                `<button type="button" class="chip ${scope === `week-${w}` ? 'is-active' : ''}" data-scope="week-${w}">Semana ${w}</button>`
-            )
+          ${(menu.weeks || [])
+            .map((w) => {
+              const lbl = w.weekNumber === 5 ? 'Cierre (29–30)' : `Semana ${w.weekNumber}`;
+              return `<button type="button" class="chip ${scope === `week-${w.weekNumber}` ? 'is-active' : ''}" data-scope="week-${w.weekNumber}">${lbl}</button>`;
+            })
             .join('')}
           <button type="button" class="chip ${scope === 'all' ? 'is-active' : ''}" data-scope="all">Mes completo</button>
         </div>
@@ -503,7 +528,7 @@ function openNewMonthModal(ctx) {
           <span class="field__label">Título del menú</span>
           <input class="input" name="title" placeholder="ej. Menú Mediterráneo - Enero 2027" />
         </label>
-        <p class="small muted">Se inicializará con la plantilla mediterránea de 4 semanas lista para personalizar.</p>
+        <p class="small muted">Se inicializará con el menú mediterráneo variado de 30 días (rotando semanas para no repetir meses seguidos).</p>
         <div class="row-between">
           <button type="button" class="btn btn--secondary" id="modal-cancel-btn">Cancelar</button>
           <button type="submit" class="btn btn--primary">Crear menú</button>
@@ -520,7 +545,7 @@ function openNewMonthModal(ctx) {
         const mk = String(fd.get('monthKey'));
         const title = String(fd.get('title') || '').trim() || `Menú Mediterráneo (${mk})`;
         await actions.updateData((draft) => {
-          const tpl = createMediterraneanMenuTemplate(mk, state.activeParent);
+          const tpl = createMediterraneanMenuTemplate(mk, state.activeParent, { rotateByMonth: true });
           tpl.title = title;
           draft.menus[mk] = tpl;
           if (!draft.shoppingList) draft.shoppingList = {};

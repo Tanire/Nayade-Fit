@@ -2,9 +2,8 @@ import {
   MEAL_TYPES,
   escapeHtml,
   formatDateEs,
-  getDayKeyFromDate,
-  getTodayIso,
-  getWeekNumberFromDate
+  getMenuSlotForDate,
+  getTodayIso
 } from '../config.js';
 import { evaluateMeal, getBadgeClassForLevel, getLevelDisplay } from '../utils/mealEvaluator.js';
 
@@ -18,9 +17,8 @@ export function getPlannedDishForDate(data, isoDate, mealKey) {
   const menu = menus[monthKey] || menus[Object.keys(menus).sort().reverse()[0]];
   if (!menu) return '';
 
-  const weekNum = getWeekNumberFromDate(isoDate);
-  const dayKey = getDayKeyFromDate(isoDate);
-  const weekObj = (menu.weeks || []).find((w) => w.weekNumber === weekNum) || menu.weeks?.[0];
+  const { weekNumber, dayKey } = getMenuSlotForDate(isoDate);
+  const weekObj = (menu.weeks || []).find((w) => w.weekNumber === weekNumber) || menu.weeks?.[0];
   return weekObj?.days?.[dayKey]?.[mealKey]?.dish || '';
 }
 

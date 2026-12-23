@@ -1,5 +1,6 @@
 import { escapeHtml, formatDateEs, getTodayIso } from '../config.js';
 import { calculateBMI, calculateBmrAndTdee, calculateExactAge, enrichGrowthRecords, formatDelta } from '../utils/calculations.js';
+import { getWeeklySportSummary } from '../utils/sportEvaluator.js';
 
 let activeChartMetric = 'weight';
 let growthChartInstance = null;
@@ -21,6 +22,7 @@ export function renderGrowthView(container, ctx) {
     sex: profile.sex,
     activityLevel: profile.activityLevel
   });
+  const sportSummary = getWeeklySportSummary(state.data.sportLogs || [], getTodayIso());
 
   container.innerHTML = `
     <div class="stack">
@@ -54,7 +56,13 @@ export function renderGrowthView(container, ctx) {
           <div class="metric-tile">
             <span class="metric-tile__label">TMB / Gasto diario*</span>
             <span class="metric-tile__value">${currentEnergy.bmr ?? '—'} / ${currentEnergy.tdee ?? '—'}</span>
-            <span class="metric-tile__sub muted">kcal/día (orientativo)</span>
+            <span class="metric-tile__sub muted">
+              ${
+                sportSummary.avgDailyKcal > 0
+                  ? `+${sportSummary.avgDailyKcal} kcal/d por deporte (${sportSummary.totalMinutes}m/7d)`
+                  : 'kcal/día (orientativo)'
+              }
+            </span>
           </div>
         </div>
       </section>

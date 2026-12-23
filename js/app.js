@@ -1,4 +1,4 @@
-import { APP_VERSION, DAYS_OF_WEEK, MEAL_TYPES, escapeHtml } from './config.js';
+import { APP_SIGNATURE, APP_VERSION, DAYS_OF_WEEK, MEAL_TYPES, escapeHtml } from './config.js';
 import { createDefaultData } from './data/defaultData.js';
 import {
   hasSelectedParent,
@@ -20,6 +20,7 @@ import { pullDataFromGitHub, pushDataToGitHub } from './services/githubSync.js';
 import { renderDashboardView } from './views/dashboard.js';
 import { renderMenuShoppingView, setMenuShoppingSubTab } from './views/menuShopping.js';
 import { renderFoodDiaryView } from './views/foodDiary.js';
+import { renderSportView } from './views/sport.js';
 import { renderGrowthView } from './views/growth.js';
 import { renderSettingsView } from './views/settings.js';
 
@@ -33,8 +34,19 @@ const state = {
   lastSyncAt: loadLastSyncTime()
 };
 
+// Ensure sportLogs exists on older cached data
+if (!Array.isArray(state.data.sportLogs)) {
+  state.data.sportLogs = [];
+}
+
 // Persist initial default data if local cache was empty
 saveCachedData(state.data);
+
+// Keep persistent footer signature synced with config
+const footerEl = document.getElementById('app-footer');
+if (footerEl) {
+  footerEl.innerHTML = `${escapeHtml(APP_SIGNATURE)}<span class="app-footer__sep">·</span>v${escapeHtml(APP_VERSION)}`;
+}
 
 const viewEl = document.getElementById('app-view');
 const modalBackdrop = document.getElementById('app-modal');
@@ -173,6 +185,9 @@ async function pullChanges({ silent = false } = {}) {
       return false;
     }
     state.data = res.data;
+    if (!Array.isArray(state.data.sportLogs)) {
+      state.data.sportLogs = [];
+    }
     state.sha = res.sha;
     state.dirty = false;
     state.syncStatus = 'synced';
@@ -265,13 +280,15 @@ function printMonthlyMenu(monthKey) {
   printEl.innerHTML = `
     <div style="margin-bottom:14px;">
       <h1 style="font-size:18pt;margin:0;">${escapeHtml(menu.title || `Menú ${targetKey}`)}</h1>
-      <p style="font-size:10pt;color:#444;margin:4px 0 0;">Nayade Salud · Generado el ${new Date().toLocaleDateString('es-ES')}</p>
+      <p style="font-size:10pt;color:#444;margin:4px 0 0;">Nayade Salud · Generado el ${new Date().toLocaleDateString('es-ES')} · ${escapeHtml(APP_SIGNATURE)} v${escapeHtml(APP_VERSION)}</p>
     </div>
     ${(menu.weeks || [])
-      .map(
-        (week) => `
+      .map((week) => {
+        const activeDays = DAYS_OF_WEEK.filter((d) => Boolean(week.days?.[d.key]));
+        const weekHeading = week.label || (week.weekNumber === 5 ? 'Cierre del mes (Días 29–30)' : `Semana ${week.weekNumber}`);
+        return `
       <div class="print-menu-week">
-        <h2 style="font-size:13pt;margin:0 0 6px;">Semana ${week.weekNumber}</h2>
+        <h2 style="font-size:13pt;margin:0 0 6px;">${escapeHtml(weekHeading)}</h2>
         <table class="print-menu-table">
           <thead>
             <tr>
@@ -280,20 +297,24 @@ function printMonthlyMenu(monthKey) {
             </tr>
           </thead>
           <tbody>
-            ${DAYS_OF_WEEK.map((day) => {
-              const dayMeals = week.days?.[day.key] || {};
-              return `
+            ${activeDays
+              .map((day, idx) => {
+                const dayMeals = week.days?.[day.key] || {};
+                const dayNumber = (week.weekNumber - 1) * 7 + idx + 1;
+                const dayLabel = week.weekNumber === 5 ? `Día ${dayNumber}` : `Día ${dayNumber} (${day.short})`;
+                return `
                 <tr>
-                  <td><strong>${escapeHtml(day.label)}</strong></td>
+                  <td><strong>${escapeHtml(dayLabel)}</strong></td>
                   ${MEAL_TYPES.map((m) => `<td>${escapeHtml(dayMeals[m.key]?.dish || '—')}</td>`).join('')}
                 </tr>
               `;
-            }).join('')}
+              })
+              .join('')}
           </tbody>
         </table>
       </div>
-    `
-      )
+    `;
+      })
       .join('')}
   `;
 
@@ -326,6 +347,9 @@ function renderCurrentView() {
       break;
     case 'diary':
       renderFoodDiaryView(viewEl, ctx);
+      break;
+    case 'sport':
+      renderSportView(viewEl, ctx);
       break;
     case 'growth':
       renderGrowthView(viewEl, ctx);

@@ -55,6 +55,11 @@
     <!-- Main View Container -->
     <main class="app-main" id="app-view" aria-live="polite"></main>
 
+    <!-- Persistent Signature & Version Footer -->
+    <footer class="app-footer" id="app-footer">
+      By JMSystems<span class="app-footer__sep">·</span>v0.02.05
+    </footer>
+
     <!-- Printable Menu Container (visible only on @media print) -->
     <section class="print-only" id="print-container"></section>
 
@@ -90,6 +95,18 @@
             </svg>
           </span>
           <span>Diario</span>
+        </button>
+
+        <button type="button" class="nav-item" data-route="sport">
+          <span class="nav-item__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M13 4a1.5 1.5 0 1 0 3 0 1.5 1.5 0 1 0-3 0" />
+              <path d="m7 21 3-6 2 2v4" />
+              <path d="m10 15 2-4 3 2 3-2" />
+              <path d="m6 12 4-2 2 1" />
+            </svg>
+          </span>
+          <span>Deporte</span>
         </button>
 
         <button type="button" class="nav-item" data-route="growth">

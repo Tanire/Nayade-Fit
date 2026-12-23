@@ -1,7 +1,8 @@
-import { MEAL_TYPES, escapeHtml, formatDateTimeEs, getTodayIso } from '../config.js';
+import { MEAL_TYPES, SPORT_WEEKLY_GOAL_MIN, escapeHtml, formatDateTimeEs, getTodayIso } from '../config.js';
 import { isGitHubConfigured } from '../services/storage.js';
 import { calculateBMI, calculateExactAge, enrichGrowthRecords } from '../utils/calculations.js';
 import { evaluateMeal, getBadgeClassForLevel, getLevelDisplay } from '../utils/mealEvaluator.js';
+import { getWeeklySportSummary, getWeeklyWellnessScore } from '../utils/sportEvaluator.js';
 import { getPlannedDishForDate } from './foodDiary.js';
 
 function getLast7DaysSummary(foodDiary = {}) {
@@ -67,6 +68,13 @@ export function renderDashboardView(container, ctx) {
   const todayLogs = state.data.foodDiary?.[todayIso] || {};
   const todayDoneCount = MEAL_TYPES.filter((m) => Boolean(todayLogs[m.key])).length;
   const adherence = getLast7DaysSummary(state.data.foodDiary || {});
+  const sportSummary = getWeeklySportSummary(state.data.sportLogs || [], todayIso);
+  const wellness = getWeeklyWellnessScore({
+    mealPct: adherence.pct,
+    mealCount: adherence.total,
+    sportPct: sportSummary.goalPct,
+    sportMinutes: sportSummary.totalMinutes
+  });
   const configured = isGitHubConfigured();
 
   const todayDisplay = new Date().toLocaleDateString('es-ES', {
@@ -97,6 +105,11 @@ export function renderDashboardView(container, ctx) {
               <span class="badge" style="background:rgba(255,255,255,0.22); color:#FFFFFF;">
                 🌸 ${escapeHtml(profile.name)} · ${escapeHtml(age.label)}
               </span>
+              ${
+                wellness.hasData
+                  ? `<span class="badge" style="background:rgba(255,255,255,0.26); color:#FFFFFF;">✨ Bienestar: ${wellness.score}/100</span>`
+                  : ''
+              }
             </div>
           </div>
           <button type="button" class="btn btn--sm" id="dash-go-growth" style="background:rgba(255,255,255,0.22); color:#fff;">
@@ -169,6 +182,34 @@ export function renderDashboardView(container, ctx) {
                 .join('')}
             </div>
           </div>
+        </div>
+      </section>
+
+      <!-- Weekly Sport & Movement Summary Card -->
+      <section class="card stack-sm">
+        <div class="row-between">
+          <div>
+            <h2 class="card__title">Deporte y movimiento (7 días)</h2>
+            <p class="xs muted">
+              ${
+                sportSummary.totalMinutes > 0
+                  ? `${sportSummary.totalMinutes}/${SPORT_WEEKLY_GOAL_MIN} min · ⭐ ${sportSummary.totalPoints} pts · 🔥 ${sportSummary.totalCalories} kcal`
+                  : 'Anota baile, paseos o deporte para sumar puntos de bienestar'
+              }
+            </p>
+          </div>
+          <span class="badge ${sportSummary.badge.badgeClass}">${sportSummary.badge.icon} ${escapeHtml(sportSummary.badge.title)}</span>
+        </div>
+
+        <div class="progress">
+          <div class="progress__fill" style="width:${sportSummary.goalPct}%"></div>
+        </div>
+
+        <div class="row-between" style="margin-top:2px;">
+          <span class="xs muted">
+            Hoy: <strong>${sportSummary.todayMinutes} min</strong>${sportSummary.streak > 0 ? ` · 🔥 Racha ${sportSummary.streak}d` : ''}
+          </span>
+          <button type="button" class="btn btn--primary btn--sm" id="dash-go-sport">+ Anotar deporte</button>
         </div>
       </section>
 
@@ -247,6 +288,7 @@ export function renderDashboardView(container, ctx) {
   // Navigation shortcuts
   container.querySelector('#dash-go-growth')?.addEventListener('click', () => actions.navigate('growth'));
   container.querySelector('#dash-go-diary')?.addEventListener('click', () => actions.navigate('diary'));
+  container.querySelector('#dash-go-sport')?.addEventListener('click', () => actions.navigate('sport'));
   container.querySelector('#dash-go-menu')?.addEventListener('click', () => actions.navigate('menu', { subTab: 'menu' }));
   container.querySelector('#dash-go-shopping')?.addEventListener('click', () => actions.navigate('menu', { subTab: 'shopping' }));
   container.querySelector('#dash-setup-gh')?.addEventListener('click', () => actions.navigate('settings'));

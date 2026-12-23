@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "1.0",
+  "schemaVersion": "1.1",
   "meta": {
-    "lastUpdatedAt": "2026-12-22T18:37:08.984Z",
+    "lastUpdatedAt": "2026-12-23T14:34:18.830Z",
     "lastUpdatedBy": "Javier",
-    "appVersion": "1.0.0"
+    "appVersion": "0.02.05"
   },
   "profile": {
     "name": "Nayade",
@@ -19,16 +19,17 @@
   },
   "menus": {
     "2026-12": {
-      "title": "Menú Mediterráneo (2026-12)",
+      "title": "Menú Variado 30 Días (2026-12)",
       "updatedBy": "Javier",
-      "updatedAt": "2026-12-19T10:05:37.985Z",
+      "updatedAt": "2026-12-23T14:34:18.834Z",
       "weeks": [
         {
           "weekNumber": 1,
+          "label": "Semana 1 (Días 1–7)",
           "days": {
             "lunes": {
               "desayuno": {
-                "dish": "Leche semidesnatada, tostada integral con aceite de oliva y mandarina",
+                "dish": "Leche + tostada integral con tomate y aceite de oliva",
                 "ingredients": [
                   {
                     "name": "Leche semidesnatada",
@@ -41,19 +42,19 @@
                     "category": "legumbres_cereales"
                   },
                   {
+                    "name": "Tomate",
+                    "quantity": "0.5 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
                     "name": "Aceite de oliva virgen extra",
                     "quantity": "1 cdta",
                     "category": "otros"
-                  },
-                  {
-                    "name": "Mandarina",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
                   }
                 ]
               },
               "mediaManana": {
-                "dish": "Manzana entera y un puñadito de nueces",
+                "dish": "1 manzana + 3-4 nueces",
                 "ingredients": [
                   {
                     "name": "Manzana",
@@ -68,7 +69,7 @@
                 ]
               },
               "comida": {
-                "dish": "Lentejas estofadas con verduras y ensalada de tomate",
+                "dish": "Lentejas estofadas con verduras + ensalada de tomate + 1 naranja",
                 "ingredients": [
                   {
                     "name": "Lentejas",
@@ -76,24 +77,24 @@
                     "category": "legumbres_cereales"
                   },
                   {
-                    "name": "Zanahoria",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Calabacín",
-                    "quantity": "0.5 ud",
+                    "name": "Verduras variadas",
+                    "quantity": "120 g",
                     "category": "fruta_verdura"
                   },
                   {
                     "name": "Tomate",
                     "quantity": "1 ud",
                     "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Naranja",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
                   }
                 ]
               },
               "merienda": {
-                "dish": "Yogur natural sin azúcar con plátano",
+                "dish": "Yogur natural sin azúcar con canela",
                 "ingredients": [
                   {
                     "name": "Yogur natural",
@@ -101,14 +102,14 @@
                     "category": "lacteos"
                   },
                   {
-                    "name": "Plátano",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
+                    "name": "Canela",
+                    "quantity": "1 pizca",
+                    "category": "otros"
                   }
                 ]
               },
               "cena": {
-                "dish": "Merluza a la plancha con brócoli al vapor y patata cocida",
+                "dish": "Merluza a la plancha con judías verdes y patata cocida + 1 pera",
                 "ingredients": [
                   {
                     "name": "Merluza",
@@ -116,13 +117,18 @@
                     "category": "proteinas"
                   },
                   {
-                    "name": "Brócoli",
-                    "quantity": "100 g",
+                    "name": "Judías verdes",
+                    "quantity": "120 g",
                     "category": "fruta_verdura"
                   },
                   {
                     "name": "Patata",
                     "quantity": "1 mediana",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Pera",
+                    "quantity": "1 ud",
                     "category": "fruta_verdura"
                   }
                 ]
@@ -130,7 +136,7 @@
             },
             "martes": {
               "desayuno": {
-                "dish": "Yogur natural con copos de avena y fresas o kiwi",
+                "dish": "Yogur natural con avena y frutos rojos",
                 "ingredients": [
                   {
                     "name": "Yogur natural",
@@ -143,18 +149,58 @@
                     "category": "legumbres_cereales"
                   },
                   {
+                    "name": "Frutos rojos",
+                    "quantity": "60 g",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "mediaManana": {
+                "dish": "1 mandarina + un puñado pequeño de almendras",
+                "ingredients": [
+                  {
+                    "name": "Mandarina",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Almendras naturales",
+                    "quantity": "15 g",
+                    "category": "otros"
+                  }
+                ]
+              },
+              "comida": {
+                "dish": "Pechuga de pollo a la plancha con brócoli y arroz integral + 1 kiwi",
+                "ingredients": [
+                  {
+                    "name": "Pechuga de pollo",
+                    "quantity": "120 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Brócoli",
+                    "quantity": "120 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Arroz integral",
+                    "quantity": "70 g",
+                    "category": "legumbres_cereales"
+                  },
+                  {
                     "name": "Kiwi",
                     "quantity": "1 ud",
                     "category": "fruta_verdura"
                   }
                 ]
               },
-              "mediaManana": {
-                "dish": "Bocadillo pequeño integral de queso fresco y tomate",
+              "merienda": {
+                "dish": "Tostada integral con queso fresco y tomate",
                 "ingredients": [
                   {
                     "name": "Pan integral",
-                    "quantity": "50 g",
+                    "quantity": "1 rebanada",
                     "category": "legumbres_cereales"
                   },
                   {
@@ -169,49 +215,9 @@
                   }
                 ]
               },
-              "comida": {
-                "dish": "Pechuga de pollo a la plancha con arroz integral y pimientos asados",
-                "ingredients": [
-                  {
-                    "name": "Pechuga de pollo",
-                    "quantity": "120 g",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Arroz integral",
-                    "quantity": "70 g",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Pimiento rojo",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "merienda": {
-                "dish": "Pera entera y almendras naturales",
-                "ingredients": [
-                  {
-                    "name": "Pera",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Almendras naturales",
-                    "quantity": "15 g",
-                    "category": "otros"
-                  }
-                ]
-              },
               "cena": {
-                "dish": "Crema de calabaza y tortilla francesa de 2 huevos con espinacas",
+                "dish": "Tortilla francesa de 2 huevos con espinacas + ensalada + 1 mandarina",
                 "ingredients": [
-                  {
-                    "name": "Calabaza",
-                    "quantity": "150 g",
-                    "category": "fruta_verdura"
-                  },
                   {
                     "name": "Huevos",
                     "quantity": "2 uds",
@@ -219,7 +225,17 @@
                   },
                   {
                     "name": "Espinacas frescas",
+                    "quantity": "70 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Lechuga / brotes verdes",
                     "quantity": "60 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Mandarina",
+                    "quantity": "1 ud",
                     "category": "fruta_verdura"
                   }
                 ]
@@ -227,7 +243,7 @@
             },
             "miercoles": {
               "desayuno": {
-                "dish": "Leche semidesnatada con pan integral con tomate triturado y AOVE",
+                "dish": "Leche + tostada integral con aguacate y pavo",
                 "ingredients": [
                   {
                     "name": "Leche semidesnatada",
@@ -240,29 +256,34 @@
                     "category": "legumbres_cereales"
                   },
                   {
-                    "name": "Tomate",
+                    "name": "Aguacate",
                     "quantity": "0.5 ud",
                     "category": "fruta_verdura"
                   },
                   {
-                    "name": "Aceite de oliva virgen extra",
-                    "quantity": "1 cdta",
-                    "category": "otros"
+                    "name": "Pechuga de pavo en lonchas",
+                    "quantity": "35 g",
+                    "category": "proteinas"
                   }
                 ]
               },
               "mediaManana": {
-                "dish": "Plátano y un vaso de agua",
+                "dish": "Bocadillo integral pequeño de queso fresco",
                 "ingredients": [
                   {
-                    "name": "Plátano",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
+                    "name": "Pan integral",
+                    "quantity": "50 g",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Queso fresco",
+                    "quantity": "40 g",
+                    "category": "lacteos"
                   }
                 ]
               },
               "comida": {
-                "dish": "Garbanzos con espinacas y huevo duro + naranja de postre",
+                "dish": "Garbanzos con espinacas y huevo duro + ensalada + 1 manzana",
                 "ingredients": [
                   {
                     "name": "Garbanzos cocidos",
@@ -280,29 +301,34 @@
                     "category": "proteinas"
                   },
                   {
-                    "name": "Naranja",
+                    "name": "Lechuga / brotes verdes",
+                    "quantity": "60 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Manzana",
                     "quantity": "1 ud",
                     "category": "fruta_verdura"
                   }
                 ]
               },
               "merienda": {
-                "dish": "Queso fresco batido con arándanos",
+                "dish": "1 plátano pequeño + yogur natural",
                 "ingredients": [
                   {
-                    "name": "Queso fresco batido",
-                    "quantity": "120 g",
-                    "category": "lacteos"
+                    "name": "Plátano",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
                   },
                   {
-                    "name": "Arándanos",
-                    "quantity": "50 g",
-                    "category": "fruta_verdura"
+                    "name": "Yogur natural",
+                    "quantity": "1 ud",
+                    "category": "lacteos"
                   }
                 ]
               },
               "cena": {
-                "dish": "Salmón al horno con calabacín y zanahoria salteada",
+                "dish": "Salmón al horno con calabacín y cebolla asada + 1 kiwi",
                 "ingredients": [
                   {
                     "name": "Salmón",
@@ -315,7 +341,12 @@
                     "category": "fruta_verdura"
                   },
                   {
-                    "name": "Zanahoria",
+                    "name": "Cebolla",
+                    "quantity": "0.5 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Kiwi",
                     "quantity": "1 ud",
                     "category": "fruta_verdura"
                   }
@@ -324,7 +355,7 @@
             },
             "jueves": {
               "desayuno": {
-                "dish": "Kéfir o yogur natural con pan integral con aguacate y mandarina",
+                "dish": "Yogur natural con avena y pera troceada",
                 "ingredients": [
                   {
                     "name": "Yogur natural",
@@ -332,39 +363,34 @@
                     "category": "lacteos"
                   },
                   {
-                    "name": "Pan integral",
-                    "quantity": "1 rebanada",
+                    "name": "Copos de avena",
+                    "quantity": "35 g",
                     "category": "legumbres_cereales"
                   },
                   {
-                    "name": "Aguacate",
-                    "quantity": "0.5 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Mandarina",
+                    "name": "Pera",
                     "quantity": "1 ud",
                     "category": "fruta_verdura"
                   }
                 ]
               },
               "mediaManana": {
-                "dish": "Manzana y palitos de zanahoria",
+                "dish": "1 pera + 3-4 nueces",
                 "ingredients": [
                   {
-                    "name": "Manzana",
+                    "name": "Pera",
                     "quantity": "1 ud",
                     "category": "fruta_verdura"
                   },
                   {
-                    "name": "Zanahoria",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
+                    "name": "Nueces naturales",
+                    "quantity": "15 g",
+                    "category": "otros"
                   }
                 ]
               },
               "comida": {
-                "dish": "Pasta integral con salsa de tomate casera, atún natural y ensalada verde",
+                "dish": "Pasta integral con salsa de tomate casera, atún y verduras + 1 naranja",
                 "ingredients": [
                   {
                     "name": "Pasta integral",
@@ -382,24 +408,116 @@
                     "category": "proteinas"
                   },
                   {
-                    "name": "Lechuga / brotes verdes",
-                    "quantity": "60 g",
+                    "name": "Verduras variadas",
+                    "quantity": "100 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Naranja",
+                    "quantity": "1 ud",
                     "category": "fruta_verdura"
                   }
                 ]
               },
               "merienda": {
-                "dish": "Tostada integral con hummus y fruta de temporada",
+                "dish": "Palitos de zanahoria con hummus",
                 "ingredients": [
+                  {
+                    "name": "Zanahoria",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Hummus",
+                    "quantity": "40 g",
+                    "category": "legumbres_cereales"
+                  }
+                ]
+              },
+              "cena": {
+                "dish": "Crema de calabaza y puerro + filete de pavo a la plancha + yogur natural",
+                "ingredients": [
+                  {
+                    "name": "Calabaza",
+                    "quantity": "150 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Puerro",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Pechuga de pavo",
+                    "quantity": "120 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Yogur natural",
+                    "quantity": "1 ud",
+                    "category": "lacteos"
+                  }
+                ]
+              }
+            },
+            "viernes": {
+              "desayuno": {
+                "dish": "Leche + tostada integral con queso fresco y pavo",
+                "ingredients": [
+                  {
+                    "name": "Leche semidesnatada",
+                    "quantity": "1 vaso",
+                    "category": "lacteos"
+                  },
                   {
                     "name": "Pan integral",
                     "quantity": "1 rebanada",
                     "category": "legumbres_cereales"
                   },
                   {
-                    "name": "Hummus",
-                    "quantity": "40 g",
+                    "name": "Queso fresco",
+                    "quantity": "35 g",
+                    "category": "lacteos"
+                  },
+                  {
+                    "name": "Pechuga de pavo en lonchas",
+                    "quantity": "35 g",
+                    "category": "proteinas"
+                  }
+                ]
+              },
+              "mediaManana": {
+                "dish": "1 manzana",
+                "ingredients": [
+                  {
+                    "name": "Manzana",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "comida": {
+                "dish": "Alubias blancas con zanahoria y puerro + ensalada + 1 pera",
+                "ingredients": [
+                  {
+                    "name": "Alubias blancas cocidas",
+                    "quantity": "150 g",
                     "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Zanahoria",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Puerro",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Lechuga / brotes verdes",
+                    "quantity": "60 g",
+                    "category": "fruta_verdura"
                   },
                   {
                     "name": "Pera",
@@ -408,34 +526,166 @@
                   }
                 ]
               },
-              "cena": {
-                "dish": "Pavo a la plancha con judías verdes salteadas y patata al vapor",
+              "merienda": {
+                "dish": "1 naranja + un puñado pequeño de avellanas",
                 "ingredients": [
                   {
-                    "name": "Pechuga de pavo",
-                    "quantity": "120 g",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Judías verdes",
-                    "quantity": "120 g",
+                    "name": "Naranja",
+                    "quantity": "1 ud",
                     "category": "fruta_verdura"
                   },
                   {
-                    "name": "Patata",
-                    "quantity": "1 mediana",
+                    "name": "Avellanas naturales",
+                    "quantity": "15 g",
+                    "category": "otros"
+                  }
+                ]
+              },
+              "cena": {
+                "dish": "Revuelto de 2 huevos con champiñones y gambas + ensalada + 1 mandarina",
+                "ingredients": [
+                  {
+                    "name": "Huevos",
+                    "quantity": "2 uds",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Champiñones",
+                    "quantity": "80 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Gambas",
+                    "quantity": "80 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Lechuga / brotes verdes",
+                    "quantity": "60 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Mandarina",
+                    "quantity": "1 ud",
                     "category": "fruta_verdura"
                   }
                 ]
               }
             },
-            "viernes": {
+            "sabado": {
               "desayuno": {
-                "dish": "Leche semidesnatada, gachas de avena con canela y manzana",
+                "dish": "Tostada integral con tomate, aceite y jamón cocido (extra)",
                 "ingredients": [
                   {
-                    "name": "Leche semidesnatada",
-                    "quantity": "1 vaso",
+                    "name": "Pan integral",
+                    "quantity": "1 rebanada",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Tomate",
+                    "quantity": "0.5 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Aceite de oliva virgen extra",
+                    "quantity": "1 cdta",
+                    "category": "otros"
+                  },
+                  {
+                    "name": "Jamón cocido extra",
+                    "quantity": "40 g",
+                    "category": "proteinas"
+                  }
+                ]
+              },
+              "mediaManana": {
+                "dish": "1 plátano pequeño",
+                "ingredients": [
+                  {
+                    "name": "Plátano",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "comida": {
+                "dish": "Pescado blanco al horno con patata panadera ligera y pimientos + 1 kiwi",
+                "ingredients": [
+                  {
+                    "name": "Pescado blanco",
+                    "quantity": "130 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Patata",
+                    "quantity": "1 mediana",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Pimiento rojo",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Kiwi",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "merienda": {
+                "dish": "Yogur natural con manzana troceada",
+                "ingredients": [
+                  {
+                    "name": "Yogur natural",
+                    "quantity": "1 ud",
+                    "category": "lacteos"
+                  },
+                  {
+                    "name": "Manzana",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "cena": {
+                "dish": "Pizza casera en base integral con tomate, mozzarella y verduras + ensalada",
+                "ingredients": [
+                  {
+                    "name": "Masa integral",
+                    "quantity": "1 base",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Tomate natural triturado",
+                    "quantity": "80 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Mozzarella fresca",
+                    "quantity": "60 g",
+                    "category": "lacteos"
+                  },
+                  {
+                    "name": "Verduras variadas",
+                    "quantity": "80 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Lechuga / brotes verdes",
+                    "quantity": "60 g",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              }
+            },
+            "domingo": {
+              "desayuno": {
+                "dish": "Yogur natural con avena y manzana",
+                "ingredients": [
+                  {
+                    "name": "Yogur natural",
+                    "quantity": "1 ud",
                     "category": "lacteos"
                   },
                   {
@@ -451,206 +701,7 @@
                 ]
               },
               "mediaManana": {
-                "dish": "Kiwi y un puñadito de nueces",
-                "ingredients": [
-                  {
-                    "name": "Kiwi",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Nueces naturales",
-                    "quantity": "15 g",
-                    "category": "otros"
-                  }
-                ]
-              },
-              "comida": {
-                "dish": "Alubias blancas con verduras y ensalada de pepino y tomate",
-                "ingredients": [
-                  {
-                    "name": "Alubias blancas cocidas",
-                    "quantity": "150 g",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Pepino",
-                    "quantity": "0.5 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Tomate",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "merienda": {
-                "dish": "Yogur natural con plátano y semillas de chía",
-                "ingredients": [
-                  {
-                    "name": "Yogur natural",
-                    "quantity": "1 ud",
-                    "category": "lacteos"
-                  },
-                  {
-                    "name": "Plátano",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "cena": {
-                "dish": "Lubina o dorada al horno con espárragos verdes y boniato",
-                "ingredients": [
-                  {
-                    "name": "Lubina o dorada",
-                    "quantity": "130 g",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Espárragos verdes",
-                    "quantity": "100 g",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Boniato",
-                    "quantity": "120 g",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              }
-            },
-            "sabado": {
-              "desayuno": {
-                "dish": "Tostada integral con huevo revuelto, tomate cherry y leche",
-                "ingredients": [
-                  {
-                    "name": "Pan integral",
-                    "quantity": "1 rebanada",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Huevos",
-                    "quantity": "1 ud",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Tomate cherry",
-                    "quantity": "6 uds",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Leche semidesnatada",
-                    "quantity": "1 vaso",
-                    "category": "lacteos"
-                  }
-                ]
-              },
-              "mediaManana": {
-                "dish": "Naranja entera",
-                "ingredients": [
-                  {
-                    "name": "Naranja",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "comida": {
-                "dish": "Arroz caldoso con verduras y calamares o pollo + ensalada",
-                "ingredients": [
-                  {
-                    "name": "Arroz",
-                    "quantity": "75 g",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Calamares",
-                    "quantity": "120 g",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Pimiento verde",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Lechuga / brotes verdes",
-                    "quantity": "60 g",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "merienda": {
-                "dish": "Fruta variada (manzana y fresas) con queso fresco",
-                "ingredients": [
-                  {
-                    "name": "Manzana",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Queso fresco",
-                    "quantity": "50 g",
-                    "category": "lacteos"
-                  }
-                ]
-              },
-              "cena": {
-                "dish": "Pizza casera de base integral con tomate natural, mozzarella, champiñones y rúcula",
-                "ingredients": [
-                  {
-                    "name": "Masa integral",
-                    "quantity": "1 base",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Mozzarella fresca",
-                    "quantity": "60 g",
-                    "category": "lacteos"
-                  },
-                  {
-                    "name": "Champiñones",
-                    "quantity": "80 g",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Rúcula",
-                    "quantity": "40 g",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              }
-            },
-            "domingo": {
-              "desayuno": {
-                "dish": "Tortitas caseras de avena y plátano con yogur natural",
-                "ingredients": [
-                  {
-                    "name": "Copos de avena",
-                    "quantity": "40 g",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Plátano",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Huevos",
-                    "quantity": "1 ud",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Yogur natural",
-                    "quantity": "1 ud",
-                    "category": "lacteos"
-                  }
-                ]
-              },
-              "mediaManana": {
-                "dish": "Mandarina y almendras naturales",
+                "dish": "1 mandarina + almendras",
                 "ingredients": [
                   {
                     "name": "Mandarina",
@@ -665,67 +716,67 @@
                 ]
               },
               "comida": {
-                "dish": "Pollo al horno con patatas panadera y ensalada mediterránea",
+                "dish": "Arroz con pollo y verduras (ración normal) + ensalada + 1 naranja",
                 "ingredients": [
                   {
-                    "name": "Pollo (muslo o pechuga)",
-                    "quantity": "140 g",
+                    "name": "Arroz",
+                    "quantity": "75 g",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Pechuga de pollo",
+                    "quantity": "120 g",
                     "category": "proteinas"
                   },
                   {
-                    "name": "Patata",
-                    "quantity": "1 mediana",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Tomate",
-                    "quantity": "1 ud",
+                    "name": "Verduras variadas",
+                    "quantity": "100 g",
                     "category": "fruta_verdura"
                   },
                   {
                     "name": "Lechuga / brotes verdes",
                     "quantity": "60 g",
                     "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Naranja",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
                   }
                 ]
               },
               "merienda": {
-                "dish": "Pera y vaso de leche semidesnatada",
+                "dish": "Tostada integral con aguacate",
                 "ingredients": [
                   {
-                    "name": "Pera",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
+                    "name": "Pan integral",
+                    "quantity": "1 rebanada",
+                    "category": "legumbres_cereales"
                   },
                   {
-                    "name": "Leche semidesnatada",
-                    "quantity": "1 vaso",
-                    "category": "lacteos"
+                    "name": "Aguacate",
+                    "quantity": "0.5 ud",
+                    "category": "fruta_verdura"
                   }
                 ]
               },
               "cena": {
-                "dish": "Crema de calabacín y puerro + revuelto de champiñones con pan integral",
+                "dish": "Puré de verduras variadas + pechuga de pavo a la plancha + yogur natural",
                 "ingredients": [
                   {
-                    "name": "Calabacín",
-                    "quantity": "1 ud",
+                    "name": "Verduras variadas",
+                    "quantity": "180 g",
                     "category": "fruta_verdura"
                   },
                   {
-                    "name": "Puerro",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Huevos",
-                    "quantity": "2 uds",
+                    "name": "Pechuga de pavo",
+                    "quantity": "120 g",
                     "category": "proteinas"
                   },
                   {
-                    "name": "Champiñones",
-                    "quantity": "80 g",
-                    "category": "fruta_verdura"
+                    "name": "Yogur natural",
+                    "quantity": "1 ud",
+                    "category": "lacteos"
                   }
                 ]
               }
@@ -734,10 +785,11 @@
         },
         {
           "weekNumber": 2,
+          "label": "Semana 2 (Días 8–14)",
           "days": {
             "lunes": {
               "desayuno": {
-                "dish": "Leche semidesnatada, tostada integral con aceite de oliva y mandarina",
+                "dish": "Leche + tostada integral con queso fresco",
                 "ingredients": [
                   {
                     "name": "Leche semidesnatada",
@@ -750,156 +802,14 @@
                     "category": "legumbres_cereales"
                   },
                   {
-                    "name": "Aceite de oliva virgen extra",
-                    "quantity": "1 cdta",
-                    "category": "otros"
-                  },
-                  {
-                    "name": "Mandarina",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "mediaManana": {
-                "dish": "Manzana entera y un puñadito de nueces",
-                "ingredients": [
-                  {
-                    "name": "Manzana",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Nueces naturales",
-                    "quantity": "15 g",
-                    "category": "otros"
-                  }
-                ]
-              },
-              "comida": {
-                "dish": "Lentejas estofadas con verduras y ensalada de tomate",
-                "ingredients": [
-                  {
-                    "name": "Lentejas",
-                    "quantity": "80 g",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Zanahoria",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Calabacín",
-                    "quantity": "0.5 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Tomate",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "merienda": {
-                "dish": "Yogur natural sin azúcar con plátano",
-                "ingredients": [
-                  {
-                    "name": "Yogur natural",
-                    "quantity": "1 ud",
-                    "category": "lacteos"
-                  },
-                  {
-                    "name": "Plátano",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "cena": {
-                "dish": "Merluza a la plancha con brócoli al vapor y patata cocida",
-                "ingredients": [
-                  {
-                    "name": "Merluza",
-                    "quantity": "120 g",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Brócoli",
-                    "quantity": "100 g",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Patata",
-                    "quantity": "1 mediana",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              }
-            },
-            "martes": {
-              "desayuno": {
-                "dish": "Yogur natural con copos de avena y fresas o kiwi",
-                "ingredients": [
-                  {
-                    "name": "Yogur natural",
-                    "quantity": "1 ud",
-                    "category": "lacteos"
-                  },
-                  {
-                    "name": "Copos de avena",
-                    "quantity": "35 g",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Kiwi",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "mediaManana": {
-                "dish": "Bocadillo pequeño integral de queso fresco y tomate",
-                "ingredients": [
-                  {
-                    "name": "Pan integral",
-                    "quantity": "50 g",
-                    "category": "legumbres_cereales"
-                  },
-                  {
                     "name": "Queso fresco",
                     "quantity": "40 g",
                     "category": "lacteos"
-                  },
-                  {
-                    "name": "Tomate",
-                    "quantity": "0.5 ud",
-                    "category": "fruta_verdura"
                   }
                 ]
               },
-              "comida": {
-                "dish": "Pechuga de pollo a la plancha con arroz integral y pimientos asados",
-                "ingredients": [
-                  {
-                    "name": "Pechuga de pollo",
-                    "quantity": "120 g",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Arroz integral",
-                    "quantity": "70 g",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Pimiento rojo",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "merienda": {
-                "dish": "Pera entera y almendras naturales",
+              "mediaManana": {
+                "dish": "1 pera + almendras",
                 "ingredients": [
                   {
                     "name": "Pera",
@@ -913,177 +823,28 @@
                   }
                 ]
               },
-              "cena": {
-                "dish": "Crema de calabaza y tortilla francesa de 2 huevos con espinacas",
-                "ingredients": [
-                  {
-                    "name": "Calabaza",
-                    "quantity": "150 g",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Huevos",
-                    "quantity": "2 uds",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Espinacas frescas",
-                    "quantity": "60 g",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              }
-            },
-            "miercoles": {
-              "desayuno": {
-                "dish": "Leche semidesnatada con pan integral con tomate triturado y AOVE",
-                "ingredients": [
-                  {
-                    "name": "Leche semidesnatada",
-                    "quantity": "1 vaso",
-                    "category": "lacteos"
-                  },
-                  {
-                    "name": "Pan integral",
-                    "quantity": "1 rebanada",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Tomate",
-                    "quantity": "0.5 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Aceite de oliva virgen extra",
-                    "quantity": "1 cdta",
-                    "category": "otros"
-                  }
-                ]
-              },
-              "mediaManana": {
-                "dish": "Plátano y un vaso de agua",
-                "ingredients": [
-                  {
-                    "name": "Plátano",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
               "comida": {
-                "dish": "Garbanzos con espinacas y huevo duro + naranja de postre",
+                "dish": "Ensalada completa (lechuga, tomate, garbanzos, huevo, atún) + 1 manzana",
                 "ingredients": [
                   {
-                    "name": "Garbanzos cocidos",
-                    "quantity": "150 g",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Espinacas frescas",
+                    "name": "Lechuga / brotes verdes",
                     "quantity": "80 g",
                     "category": "fruta_verdura"
                   },
                   {
+                    "name": "Tomate",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Garbanzos cocidos",
+                    "quantity": "120 g",
+                    "category": "legumbres_cereales"
+                  },
+                  {
                     "name": "Huevos",
                     "quantity": "1 ud",
                     "category": "proteinas"
-                  },
-                  {
-                    "name": "Naranja",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "merienda": {
-                "dish": "Queso fresco batido con arándanos",
-                "ingredients": [
-                  {
-                    "name": "Queso fresco batido",
-                    "quantity": "120 g",
-                    "category": "lacteos"
-                  },
-                  {
-                    "name": "Arándanos",
-                    "quantity": "50 g",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "cena": {
-                "dish": "Salmón al horno con calabacín y zanahoria salteada",
-                "ingredients": [
-                  {
-                    "name": "Salmón",
-                    "quantity": "120 g",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Calabacín",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Zanahoria",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              }
-            },
-            "jueves": {
-              "desayuno": {
-                "dish": "Kéfir o yogur natural con pan integral con aguacate y mandarina",
-                "ingredients": [
-                  {
-                    "name": "Yogur natural",
-                    "quantity": "1 ud",
-                    "category": "lacteos"
-                  },
-                  {
-                    "name": "Pan integral",
-                    "quantity": "1 rebanada",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Aguacate",
-                    "quantity": "0.5 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Mandarina",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "mediaManana": {
-                "dish": "Manzana y palitos de zanahoria",
-                "ingredients": [
-                  {
-                    "name": "Manzana",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Zanahoria",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "comida": {
-                "dish": "Pasta integral con salsa de tomate casera, atún natural y ensalada verde",
-                "ingredients": [
-                  {
-                    "name": "Pasta integral",
-                    "quantity": "75 g",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Tomate natural triturado",
-                    "quantity": "100 g",
-                    "category": "fruta_verdura"
                   },
                   {
                     "name": "Atún al natural",
@@ -1091,111 +852,14 @@
                     "category": "proteinas"
                   },
                   {
-                    "name": "Lechuga / brotes verdes",
-                    "quantity": "60 g",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "merienda": {
-                "dish": "Tostada integral con hummus y fruta de temporada",
-                "ingredients": [
-                  {
-                    "name": "Pan integral",
-                    "quantity": "1 rebanada",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Hummus",
-                    "quantity": "40 g",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Pera",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "cena": {
-                "dish": "Pavo a la plancha con judías verdes salteadas y patata al vapor",
-                "ingredients": [
-                  {
-                    "name": "Pechuga de pavo",
-                    "quantity": "120 g",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Judías verdes",
-                    "quantity": "120 g",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Patata",
-                    "quantity": "1 mediana",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              }
-            },
-            "viernes": {
-              "desayuno": {
-                "dish": "Leche semidesnatada, gachas de avena con canela y manzana",
-                "ingredients": [
-                  {
-                    "name": "Leche semidesnatada",
-                    "quantity": "1 vaso",
-                    "category": "lacteos"
-                  },
-                  {
-                    "name": "Copos de avena",
-                    "quantity": "35 g",
-                    "category": "legumbres_cereales"
-                  },
-                  {
                     "name": "Manzana",
                     "quantity": "1 ud",
                     "category": "fruta_verdura"
                   }
                 ]
               },
-              "mediaManana": {
-                "dish": "Kiwi y un puñadito de nueces",
-                "ingredients": [
-                  {
-                    "name": "Kiwi",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Nueces naturales",
-                    "quantity": "15 g",
-                    "category": "otros"
-                  }
-                ]
-              },
-              "comida": {
-                "dish": "Alubias blancas con verduras y ensalada de pepino y tomate",
-                "ingredients": [
-                  {
-                    "name": "Alubias blancas cocidas",
-                    "quantity": "150 g",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Pepino",
-                    "quantity": "0.5 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Tomate",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
               "merienda": {
-                "dish": "Yogur natural con plátano y semillas de chía",
+                "dish": "Yogur natural con plátano troceado",
                 "ingredients": [
                   {
                     "name": "Yogur natural",
@@ -1210,7 +874,7 @@
                 ]
               },
               "cena": {
-                "dish": "Lubina o dorada al horno con espárragos verdes y boniato",
+                "dish": "Dorada o lubina al horno con espárragos verdes + 1 mandarina",
                 "ingredients": [
                   {
                     "name": "Lubina o dorada",
@@ -1223,163 +887,61 @@
                     "category": "fruta_verdura"
                   },
                   {
-                    "name": "Boniato",
-                    "quantity": "120 g",
+                    "name": "Mandarina",
+                    "quantity": "1 ud",
                     "category": "fruta_verdura"
                   }
                 ]
               }
             },
-            "sabado": {
+            "martes": {
               "desayuno": {
-                "dish": "Tostada integral con huevo revuelto, tomate cherry y leche",
+                "dish": "Yogur natural con avena y kiwi",
                 "ingredients": [
                   {
-                    "name": "Pan integral",
-                    "quantity": "1 rebanada",
+                    "name": "Yogur natural",
+                    "quantity": "1 ud",
+                    "category": "lacteos"
+                  },
+                  {
+                    "name": "Copos de avena",
+                    "quantity": "35 g",
                     "category": "legumbres_cereales"
                   },
                   {
-                    "name": "Huevos",
+                    "name": "Kiwi",
                     "quantity": "1 ud",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Tomate cherry",
-                    "quantity": "6 uds",
                     "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Leche semidesnatada",
-                    "quantity": "1 vaso",
-                    "category": "lacteos"
                   }
                 ]
               },
               "mediaManana": {
-                "dish": "Naranja entera",
+                "dish": "1 naranja + nueces",
                 "ingredients": [
                   {
                     "name": "Naranja",
                     "quantity": "1 ud",
                     "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "comida": {
-                "dish": "Arroz caldoso con verduras y calamares o pollo + ensalada",
-                "ingredients": [
-                  {
-                    "name": "Arroz",
-                    "quantity": "75 g",
-                    "category": "legumbres_cereales"
                   },
                   {
-                    "name": "Calamares",
-                    "quantity": "120 g",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Pimiento verde",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Lechuga / brotes verdes",
-                    "quantity": "60 g",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "merienda": {
-                "dish": "Fruta variada (manzana y fresas) con queso fresco",
-                "ingredients": [
-                  {
-                    "name": "Manzana",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Queso fresco",
-                    "quantity": "50 g",
-                    "category": "lacteos"
-                  }
-                ]
-              },
-              "cena": {
-                "dish": "Pizza casera de base integral con tomate natural, mozzarella, champiñones y rúcula",
-                "ingredients": [
-                  {
-                    "name": "Masa integral",
-                    "quantity": "1 base",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Mozzarella fresca",
-                    "quantity": "60 g",
-                    "category": "lacteos"
-                  },
-                  {
-                    "name": "Champiñones",
-                    "quantity": "80 g",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Rúcula",
-                    "quantity": "40 g",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              }
-            },
-            "domingo": {
-              "desayuno": {
-                "dish": "Tortitas caseras de avena y plátano con yogur natural",
-                "ingredients": [
-                  {
-                    "name": "Copos de avena",
-                    "quantity": "40 g",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Plátano",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Huevos",
-                    "quantity": "1 ud",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Yogur natural",
-                    "quantity": "1 ud",
-                    "category": "lacteos"
-                  }
-                ]
-              },
-              "mediaManana": {
-                "dish": "Mandarina y almendras naturales",
-                "ingredients": [
-                  {
-                    "name": "Mandarina",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Almendras naturales",
+                    "name": "Nueces naturales",
                     "quantity": "15 g",
                     "category": "otros"
                   }
                 ]
               },
               "comida": {
-                "dish": "Pollo al horno con patatas panadera y ensalada mediterránea",
+                "dish": "Pollo guisado con verduras y patata + ensalada + 1 pera",
                 "ingredients": [
                   {
                     "name": "Pollo (muslo o pechuga)",
-                    "quantity": "140 g",
+                    "quantity": "130 g",
                     "category": "proteinas"
+                  },
+                  {
+                    "name": "Verduras variadas",
+                    "quantity": "120 g",
+                    "category": "fruta_verdura"
                   },
                   {
                     "name": "Patata",
@@ -1387,34 +949,39 @@
                     "category": "fruta_verdura"
                   },
                   {
-                    "name": "Tomate",
-                    "quantity": "1 ud",
+                    "name": "Lechuga / brotes verdes",
+                    "quantity": "60 g",
                     "category": "fruta_verdura"
                   },
                   {
-                    "name": "Lechuga / brotes verdes",
-                    "quantity": "60 g",
+                    "name": "Pera",
+                    "quantity": "1 ud",
                     "category": "fruta_verdura"
                   }
                 ]
               },
               "merienda": {
-                "dish": "Pera y vaso de leche semidesnatada",
+                "dish": "Tostada integral con tomate y atún al natural",
                 "ingredients": [
                   {
-                    "name": "Pera",
-                    "quantity": "1 ud",
+                    "name": "Pan integral",
+                    "quantity": "1 rebanada",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Tomate",
+                    "quantity": "0.5 ud",
                     "category": "fruta_verdura"
                   },
                   {
-                    "name": "Leche semidesnatada",
-                    "quantity": "1 vaso",
-                    "category": "lacteos"
+                    "name": "Atún al natural",
+                    "quantity": "0.5 lata",
+                    "category": "proteinas"
                   }
                 ]
               },
               "cena": {
-                "dish": "Crema de calabacín y puerro + revuelto de champiñones con pan integral",
+                "dish": "Crema de calabacín y puerro + tortilla de 2 huevos + yogur natural",
                 "ingredients": [
                   {
                     "name": "Calabacín",
@@ -1432,8 +999,518 @@
                     "category": "proteinas"
                   },
                   {
-                    "name": "Champiñones",
+                    "name": "Yogur natural",
+                    "quantity": "1 ud",
+                    "category": "lacteos"
+                  }
+                ]
+              }
+            },
+            "miercoles": {
+              "desayuno": {
+                "dish": "Leche + tostada integral con tomate y pavo",
+                "ingredients": [
+                  {
+                    "name": "Leche semidesnatada",
+                    "quantity": "1 vaso",
+                    "category": "lacteos"
+                  },
+                  {
+                    "name": "Pan integral",
+                    "quantity": "1 rebanada",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Tomate",
+                    "quantity": "0.5 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Pechuga de pavo en lonchas",
+                    "quantity": "35 g",
+                    "category": "proteinas"
+                  }
+                ]
+              },
+              "mediaManana": {
+                "dish": "Bocadillo integral pequeño de pavo y lechuga",
+                "ingredients": [
+                  {
+                    "name": "Pan integral",
+                    "quantity": "50 g",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Pechuga de pavo en lonchas",
+                    "quantity": "40 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Lechuga / brotes verdes",
+                    "quantity": "25 g",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "comida": {
+                "dish": "Lentejas con arroz integral y zanahoria + 1 kiwi",
+                "ingredients": [
+                  {
+                    "name": "Lentejas",
+                    "quantity": "70 g",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Arroz integral",
+                    "quantity": "35 g",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Zanahoria",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Kiwi",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "merienda": {
+                "dish": "1 manzana + un puñado pequeño de nueces",
+                "ingredients": [
+                  {
+                    "name": "Manzana",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Nueces naturales",
+                    "quantity": "15 g",
+                    "category": "otros"
+                  }
+                ]
+              },
+              "cena": {
+                "dish": "Sepia o calamares a la plancha con ensalada + 1 naranja",
+                "ingredients": [
+                  {
+                    "name": "Sepia o calamares",
+                    "quantity": "130 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Lechuga / brotes verdes",
                     "quantity": "80 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Naranja",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              }
+            },
+            "jueves": {
+              "desayuno": {
+                "dish": "Yogur natural con avena y pera",
+                "ingredients": [
+                  {
+                    "name": "Yogur natural",
+                    "quantity": "1 ud",
+                    "category": "lacteos"
+                  },
+                  {
+                    "name": "Copos de avena",
+                    "quantity": "35 g",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Pera",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "mediaManana": {
+                "dish": "1 mandarina",
+                "ingredients": [
+                  {
+                    "name": "Mandarina",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "comida": {
+                "dish": "Espaguetis integrales con verduras salteadas y pollo + 1 pera",
+                "ingredients": [
+                  {
+                    "name": "Espaguetis integrales",
+                    "quantity": "75 g",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Verduras variadas",
+                    "quantity": "120 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Pechuga de pollo",
+                    "quantity": "110 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Pera",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "merienda": {
+                "dish": "Hummus con palitos de pepino y zanahoria",
+                "ingredients": [
+                  {
+                    "name": "Hummus",
+                    "quantity": "40 g",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Pepino",
+                    "quantity": "0.5 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Zanahoria",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "cena": {
+                "dish": "Sopa de verduras + pescado blanco a la plancha + yogur natural",
+                "ingredients": [
+                  {
+                    "name": "Verduras variadas",
+                    "quantity": "150 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Pescado blanco",
+                    "quantity": "120 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Yogur natural",
+                    "quantity": "1 ud",
+                    "category": "lacteos"
+                  }
+                ]
+              }
+            },
+            "viernes": {
+              "desayuno": {
+                "dish": "Leche + tostada integral con aguacate",
+                "ingredients": [
+                  {
+                    "name": "Leche semidesnatada",
+                    "quantity": "1 vaso",
+                    "category": "lacteos"
+                  },
+                  {
+                    "name": "Pan integral",
+                    "quantity": "1 rebanada",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Aguacate",
+                    "quantity": "0.5 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "mediaManana": {
+                "dish": "1 manzana + almendras",
+                "ingredients": [
+                  {
+                    "name": "Manzana",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Almendras naturales",
+                    "quantity": "15 g",
+                    "category": "otros"
+                  }
+                ]
+              },
+              "comida": {
+                "dish": "Judías pintas con verduras + ensalada de tomate + 1 naranja",
+                "ingredients": [
+                  {
+                    "name": "Alubias pintas cocidas",
+                    "quantity": "150 g",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Verduras variadas",
+                    "quantity": "100 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Tomate",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Naranja",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "merienda": {
+                "dish": "Yogur natural con frutos rojos",
+                "ingredients": [
+                  {
+                    "name": "Yogur natural",
+                    "quantity": "1 ud",
+                    "category": "lacteos"
+                  },
+                  {
+                    "name": "Frutos rojos",
+                    "quantity": "60 g",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "cena": {
+                "dish": "Hamburguesa casera de pollo/pavo (al plato) con ensalada y patata asada + 1 kiwi",
+                "ingredients": [
+                  {
+                    "name": "Hamburguesa casera de pollo/pavo",
+                    "quantity": "120 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Lechuga / brotes verdes",
+                    "quantity": "60 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Patata",
+                    "quantity": "1 mediana",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Kiwi",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              }
+            },
+            "sabado": {
+              "desayuno": {
+                "dish": "Tostada integral con queso fresco y tomate",
+                "ingredients": [
+                  {
+                    "name": "Pan integral",
+                    "quantity": "1 rebanada",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Queso fresco",
+                    "quantity": "40 g",
+                    "category": "lacteos"
+                  },
+                  {
+                    "name": "Tomate",
+                    "quantity": "0.5 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "mediaManana": {
+                "dish": "1 pera",
+                "ingredients": [
+                  {
+                    "name": "Pera",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "comida": {
+                "dish": "Arroz integral con verduras y gambas + 1 manzana",
+                "ingredients": [
+                  {
+                    "name": "Arroz integral",
+                    "quantity": "75 g",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Verduras variadas",
+                    "quantity": "120 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Gambas",
+                    "quantity": "100 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Manzana",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "merienda": {
+                "dish": "1 mandarina + nueces",
+                "ingredients": [
+                  {
+                    "name": "Mandarina",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Nueces naturales",
+                    "quantity": "15 g",
+                    "category": "otros"
+                  }
+                ]
+              },
+              "cena": {
+                "dish": "Revuelto de espinacas y atún + ensalada + yogur natural",
+                "ingredients": [
+                  {
+                    "name": "Huevos",
+                    "quantity": "2 uds",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Espinacas frescas",
+                    "quantity": "80 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Atún al natural",
+                    "quantity": "1 lata",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Lechuga / brotes verdes",
+                    "quantity": "60 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Yogur natural",
+                    "quantity": "1 ud",
+                    "category": "lacteos"
+                  }
+                ]
+              }
+            },
+            "domingo": {
+              "desayuno": {
+                "dish": "Yogur natural con avena y manzana",
+                "ingredients": [
+                  {
+                    "name": "Yogur natural",
+                    "quantity": "1 ud",
+                    "category": "lacteos"
+                  },
+                  {
+                    "name": "Copos de avena",
+                    "quantity": "35 g",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Manzana",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "mediaManana": {
+                "dish": "1 naranja",
+                "ingredients": [
+                  {
+                    "name": "Naranja",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "comida": {
+                "dish": "Asado de pollo con patatas y cebolla + ensalada + 1 pera",
+                "ingredients": [
+                  {
+                    "name": "Pollo (muslo o pechuga)",
+                    "quantity": "140 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Patata",
+                    "quantity": "1 mediana",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Cebolla",
+                    "quantity": "0.5 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Lechuga / brotes verdes",
+                    "quantity": "60 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Pera",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "merienda": {
+                "dish": "Tostada integral con queso fresco",
+                "ingredients": [
+                  {
+                    "name": "Pan integral",
+                    "quantity": "1 rebanada",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Queso fresco",
+                    "quantity": "40 g",
+                    "category": "lacteos"
+                  }
+                ]
+              },
+              "cena": {
+                "dish": "Crema de zanahoria y calabaza + merluza al vapor + 1 mandarina",
+                "ingredients": [
+                  {
+                    "name": "Zanahoria",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Calabaza",
+                    "quantity": "150 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Merluza",
+                    "quantity": "120 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Mandarina",
+                    "quantity": "1 ud",
                     "category": "fruta_verdura"
                   }
                 ]
@@ -1443,10 +1520,11 @@
         },
         {
           "weekNumber": 3,
+          "label": "Semana 3 (Días 15–21)",
           "days": {
             "lunes": {
               "desayuno": {
-                "dish": "Leche semidesnatada, tostada integral con aceite de oliva y mandarina",
+                "dish": "Leche + tostada integral con aceite y jamón cocido",
                 "ingredients": [
                   {
                     "name": "Leche semidesnatada",
@@ -1464,17 +1542,17 @@
                     "category": "otros"
                   },
                   {
-                    "name": "Mandarina",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
+                    "name": "Jamón cocido extra",
+                    "quantity": "35 g",
+                    "category": "proteinas"
                   }
                 ]
               },
               "mediaManana": {
-                "dish": "Manzana entera y un puñadito de nueces",
+                "dish": "1 kiwi + 3-4 nueces",
                 "ingredients": [
                   {
-                    "name": "Manzana",
+                    "name": "Kiwi",
                     "quantity": "1 ud",
                     "category": "fruta_verdura"
                   },
@@ -1486,32 +1564,37 @@
                 ]
               },
               "comida": {
-                "dish": "Lentejas estofadas con verduras y ensalada de tomate",
+                "dish": "Crema de lentejas rojas con verduras + ensalada de canónigos y tomate + 1 pera",
                 "ingredients": [
                   {
-                    "name": "Lentejas",
+                    "name": "Lentejas rojas",
                     "quantity": "80 g",
                     "category": "legumbres_cereales"
                   },
                   {
-                    "name": "Zanahoria",
-                    "quantity": "1 ud",
+                    "name": "Verduras variadas",
+                    "quantity": "100 g",
                     "category": "fruta_verdura"
                   },
                   {
-                    "name": "Calabacín",
-                    "quantity": "0.5 ud",
+                    "name": "Canónigos",
+                    "quantity": "50 g",
                     "category": "fruta_verdura"
                   },
                   {
                     "name": "Tomate",
                     "quantity": "1 ud",
                     "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Pera",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
                   }
                 ]
               },
               "merienda": {
-                "dish": "Yogur natural sin azúcar con plátano",
+                "dish": "Yogur natural sin azúcar con frutos rojos",
                 "ingredients": [
                   {
                     "name": "Yogur natural",
@@ -1519,28 +1602,28 @@
                     "category": "lacteos"
                   },
                   {
-                    "name": "Plátano",
-                    "quantity": "1 ud",
+                    "name": "Frutos rojos",
+                    "quantity": "60 g",
                     "category": "fruta_verdura"
                   }
                 ]
               },
               "cena": {
-                "dish": "Merluza a la plancha con brócoli al vapor y patata cocida",
+                "dish": "Pescadilla o gallo a la plancha con brócoli salteado + 1 mandarina",
                 "ingredients": [
                   {
-                    "name": "Merluza",
-                    "quantity": "120 g",
+                    "name": "Pescadilla o gallo",
+                    "quantity": "130 g",
                     "category": "proteinas"
                   },
                   {
                     "name": "Brócoli",
-                    "quantity": "100 g",
+                    "quantity": "120 g",
                     "category": "fruta_verdura"
                   },
                   {
-                    "name": "Patata",
-                    "quantity": "1 mediana",
+                    "name": "Mandarina",
+                    "quantity": "1 ud",
                     "category": "fruta_verdura"
                   }
                 ]
@@ -1548,7 +1631,7 @@
             },
             "martes": {
               "desayuno": {
-                "dish": "Yogur natural con copos de avena y fresas o kiwi",
+                "dish": "Yogur natural con avena y plátano en rodajas",
                 "ingredients": [
                   {
                     "name": "Yogur natural",
@@ -1561,57 +1644,17 @@
                     "category": "legumbres_cereales"
                   },
                   {
-                    "name": "Kiwi",
+                    "name": "Plátano",
                     "quantity": "1 ud",
                     "category": "fruta_verdura"
                   }
                 ]
               },
               "mediaManana": {
-                "dish": "Bocadillo pequeño integral de queso fresco y tomate",
+                "dish": "1 manzana + almendras",
                 "ingredients": [
                   {
-                    "name": "Pan integral",
-                    "quantity": "50 g",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Queso fresco",
-                    "quantity": "40 g",
-                    "category": "lacteos"
-                  },
-                  {
-                    "name": "Tomate",
-                    "quantity": "0.5 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "comida": {
-                "dish": "Pechuga de pollo a la plancha con arroz integral y pimientos asados",
-                "ingredients": [
-                  {
-                    "name": "Pechuga de pollo",
-                    "quantity": "120 g",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Arroz integral",
-                    "quantity": "70 g",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Pimiento rojo",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "merienda": {
-                "dish": "Pera entera y almendras naturales",
-                "ingredients": [
-                  {
-                    "name": "Pera",
+                    "name": "Manzana",
                     "quantity": "1 ud",
                     "category": "fruta_verdura"
                   },
@@ -1622,22 +1665,77 @@
                   }
                 ]
               },
-              "cena": {
-                "dish": "Crema de calabaza y tortilla francesa de 2 huevos con espinacas",
+              "comida": {
+                "dish": "Pavo salteado con pimientos, calabacín y cuscús integral + 1 naranja",
                 "ingredients": [
                   {
-                    "name": "Calabaza",
-                    "quantity": "150 g",
+                    "name": "Pechuga de pavo",
+                    "quantity": "120 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Pimiento rojo",
+                    "quantity": "1 ud",
                     "category": "fruta_verdura"
                   },
+                  {
+                    "name": "Calabacín",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Cuscús integral",
+                    "quantity": "70 g",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Naranja",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "merienda": {
+                "dish": "Tostada integral con hummus",
+                "ingredients": [
+                  {
+                    "name": "Pan integral",
+                    "quantity": "1 rebanada",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Hummus",
+                    "quantity": "40 g",
+                    "category": "legumbres_cereales"
+                  }
+                ]
+              },
+              "cena": {
+                "dish": "Tortilla de calabacín y cebolla (2 huevos) + ensalada verde + 1 kiwi",
+                "ingredients": [
                   {
                     "name": "Huevos",
                     "quantity": "2 uds",
                     "category": "proteinas"
                   },
                   {
-                    "name": "Espinacas frescas",
+                    "name": "Calabacín",
+                    "quantity": "0.5 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Cebolla",
+                    "quantity": "0.5 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Lechuga / brotes verdes",
                     "quantity": "60 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Kiwi",
+                    "quantity": "1 ud",
                     "category": "fruta_verdura"
                   }
                 ]
@@ -1645,7 +1743,7 @@
             },
             "miercoles": {
               "desayuno": {
-                "dish": "Leche semidesnatada con pan integral con tomate triturado y AOVE",
+                "dish": "Leche + tostada integral con tomate y atún al natural",
                 "ingredients": [
                   {
                     "name": "Leche semidesnatada",
@@ -1663,24 +1761,29 @@
                     "category": "fruta_verdura"
                   },
                   {
-                    "name": "Aceite de oliva virgen extra",
-                    "quantity": "1 cdta",
-                    "category": "otros"
+                    "name": "Atún al natural",
+                    "quantity": "0.5 lata",
+                    "category": "proteinas"
                   }
                 ]
               },
               "mediaManana": {
-                "dish": "Plátano y un vaso de agua",
+                "dish": "Bocadillo integral pequeño de queso fresco",
                 "ingredients": [
                   {
-                    "name": "Plátano",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
+                    "name": "Pan integral",
+                    "quantity": "50 g",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Queso fresco",
+                    "quantity": "40 g",
+                    "category": "lacteos"
                   }
                 ]
               },
               "comida": {
-                "dish": "Garbanzos con espinacas y huevo duro + naranja de postre",
+                "dish": "Garbanzos con bacalao y espinacas + 1 manzana",
                 "ingredients": [
                   {
                     "name": "Garbanzos cocidos",
@@ -1688,65 +1791,167 @@
                     "category": "legumbres_cereales"
                   },
                   {
+                    "name": "Bacalao",
+                    "quantity": "110 g",
+                    "category": "proteinas"
+                  },
+                  {
                     "name": "Espinacas frescas",
                     "quantity": "80 g",
                     "category": "fruta_verdura"
                   },
                   {
-                    "name": "Huevos",
-                    "quantity": "1 ud",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Naranja",
+                    "name": "Manzana",
                     "quantity": "1 ud",
                     "category": "fruta_verdura"
                   }
                 ]
               },
               "merienda": {
-                "dish": "Queso fresco batido con arándanos",
+                "dish": "1 pera + un puñado pequeño de avellanas",
                 "ingredients": [
                   {
-                    "name": "Queso fresco batido",
-                    "quantity": "120 g",
-                    "category": "lacteos"
+                    "name": "Pera",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
                   },
                   {
-                    "name": "Arándanos",
-                    "quantity": "50 g",
-                    "category": "fruta_verdura"
+                    "name": "Avellanas naturales",
+                    "quantity": "15 g",
+                    "category": "otros"
                   }
                 ]
               },
               "cena": {
-                "dish": "Salmón al horno con calabacín y zanahoria salteada",
+                "dish": "Caballa o sardinas al horno con tomate asado + yogur natural",
                 "ingredients": [
                   {
-                    "name": "Salmón",
-                    "quantity": "120 g",
+                    "name": "Caballa o sardinas",
+                    "quantity": "130 g",
                     "category": "proteinas"
                   },
                   {
-                    "name": "Calabacín",
-                    "quantity": "1 ud",
+                    "name": "Tomate",
+                    "quantity": "2 uds",
                     "category": "fruta_verdura"
                   },
                   {
-                    "name": "Zanahoria",
+                    "name": "Yogur natural",
                     "quantity": "1 ud",
-                    "category": "fruta_verdura"
+                    "category": "lacteos"
                   }
                 ]
               }
             },
             "jueves": {
               "desayuno": {
-                "dish": "Kéfir o yogur natural con pan integral con aguacate y mandarina",
+                "dish": "Yogur natural con avena y manzana rallada",
                 "ingredients": [
                   {
                     "name": "Yogur natural",
                     "quantity": "1 ud",
+                    "category": "lacteos"
+                  },
+                  {
+                    "name": "Copos de avena",
+                    "quantity": "35 g",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Manzana",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "mediaManana": {
+                "dish": "1 mandarina + nueces",
+                "ingredients": [
+                  {
+                    "name": "Mandarina",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Nueces naturales",
+                    "quantity": "15 g",
+                    "category": "otros"
+                  }
+                ]
+              },
+              "comida": {
+                "dish": "Macarrones integrales con verduras y carne picada magra de pavo + 1 kiwi",
+                "ingredients": [
+                  {
+                    "name": "Macarrones integrales",
+                    "quantity": "75 g",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Verduras variadas",
+                    "quantity": "100 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Carne picada magra de pavo",
+                    "quantity": "100 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Kiwi",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "merienda": {
+                "dish": "Palitos de zanahoria y queso fresco",
+                "ingredients": [
+                  {
+                    "name": "Zanahoria",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Queso fresco",
+                    "quantity": "45 g",
+                    "category": "lacteos"
+                  }
+                ]
+              },
+              "cena": {
+                "dish": "Puré de puerros y patata ligera + pechuga de pollo a la plancha + 1 pera",
+                "ingredients": [
+                  {
+                    "name": "Puerro",
+                    "quantity": "2 uds",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Patata",
+                    "quantity": "1 pequeña",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Pechuga de pollo",
+                    "quantity": "120 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Pera",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              }
+            },
+            "viernes": {
+              "desayuno": {
+                "dish": "Leche + tostada integral con aguacate y tomate",
+                "ingredients": [
+                  {
+                    "name": "Leche semidesnatada",
+                    "quantity": "1 vaso",
                     "category": "lacteos"
                   },
                   {
@@ -1760,213 +1965,14 @@
                     "category": "fruta_verdura"
                   },
                   {
-                    "name": "Mandarina",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "mediaManana": {
-                "dish": "Manzana y palitos de zanahoria",
-                "ingredients": [
-                  {
-                    "name": "Manzana",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Zanahoria",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "comida": {
-                "dish": "Pasta integral con salsa de tomate casera, atún natural y ensalada verde",
-                "ingredients": [
-                  {
-                    "name": "Pasta integral",
-                    "quantity": "75 g",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Tomate natural triturado",
-                    "quantity": "100 g",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Atún al natural",
-                    "quantity": "1 lata",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Lechuga / brotes verdes",
-                    "quantity": "60 g",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "merienda": {
-                "dish": "Tostada integral con hummus y fruta de temporada",
-                "ingredients": [
-                  {
-                    "name": "Pan integral",
-                    "quantity": "1 rebanada",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Hummus",
-                    "quantity": "40 g",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Pera",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "cena": {
-                "dish": "Pavo a la plancha con judías verdes salteadas y patata al vapor",
-                "ingredients": [
-                  {
-                    "name": "Pechuga de pavo",
-                    "quantity": "120 g",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Judías verdes",
-                    "quantity": "120 g",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Patata",
-                    "quantity": "1 mediana",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              }
-            },
-            "viernes": {
-              "desayuno": {
-                "dish": "Leche semidesnatada, gachas de avena con canela y manzana",
-                "ingredients": [
-                  {
-                    "name": "Leche semidesnatada",
-                    "quantity": "1 vaso",
-                    "category": "lacteos"
-                  },
-                  {
-                    "name": "Copos de avena",
-                    "quantity": "35 g",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Manzana",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "mediaManana": {
-                "dish": "Kiwi y un puñadito de nueces",
-                "ingredients": [
-                  {
-                    "name": "Kiwi",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Nueces naturales",
-                    "quantity": "15 g",
-                    "category": "otros"
-                  }
-                ]
-              },
-              "comida": {
-                "dish": "Alubias blancas con verduras y ensalada de pepino y tomate",
-                "ingredients": [
-                  {
-                    "name": "Alubias blancas cocidas",
-                    "quantity": "150 g",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Pepino",
+                    "name": "Tomate",
                     "quantity": "0.5 ud",
                     "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Tomate",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "merienda": {
-                "dish": "Yogur natural con plátano y semillas de chía",
-                "ingredients": [
-                  {
-                    "name": "Yogur natural",
-                    "quantity": "1 ud",
-                    "category": "lacteos"
-                  },
-                  {
-                    "name": "Plátano",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "cena": {
-                "dish": "Lubina o dorada al horno con espárragos verdes y boniato",
-                "ingredients": [
-                  {
-                    "name": "Lubina o dorada",
-                    "quantity": "130 g",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Espárragos verdes",
-                    "quantity": "100 g",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Boniato",
-                    "quantity": "120 g",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              }
-            },
-            "sabado": {
-              "desayuno": {
-                "dish": "Tostada integral con huevo revuelto, tomate cherry y leche",
-                "ingredients": [
-                  {
-                    "name": "Pan integral",
-                    "quantity": "1 rebanada",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Huevos",
-                    "quantity": "1 ud",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Tomate cherry",
-                    "quantity": "6 uds",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Leche semidesnatada",
-                    "quantity": "1 vaso",
-                    "category": "lacteos"
                   }
                 ]
               },
               "mediaManana": {
-                "dish": "Naranja entera",
+                "dish": "1 naranja",
                 "ingredients": [
                   {
                     "name": "Naranja",
@@ -1976,84 +1982,62 @@
                 ]
               },
               "comida": {
-                "dish": "Arroz caldoso con verduras y calamares o pollo + ensalada",
+                "dish": "Guiso de alubias verdes con patata y zanahoria + filete de ternera magra + 1 manzana",
                 "ingredients": [
                   {
-                    "name": "Arroz",
-                    "quantity": "75 g",
-                    "category": "legumbres_cereales"
+                    "name": "Judías verdes",
+                    "quantity": "140 g",
+                    "category": "fruta_verdura"
                   },
                   {
-                    "name": "Calamares",
-                    "quantity": "120 g",
-                    "category": "proteinas"
+                    "name": "Patata",
+                    "quantity": "1 mediana",
+                    "category": "fruta_verdura"
                   },
                   {
-                    "name": "Pimiento verde",
+                    "name": "Zanahoria",
                     "quantity": "1 ud",
                     "category": "fruta_verdura"
                   },
                   {
-                    "name": "Lechuga / brotes verdes",
-                    "quantity": "60 g",
+                    "name": "Ternera magra",
+                    "quantity": "110 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Manzana",
+                    "quantity": "1 ud",
                     "category": "fruta_verdura"
                   }
                 ]
               },
               "merienda": {
-                "dish": "Fruta variada (manzana y fresas) con queso fresco",
+                "dish": "Yogur natural con canela",
                 "ingredients": [
                   {
-                    "name": "Manzana",
+                    "name": "Yogur natural",
                     "quantity": "1 ud",
-                    "category": "fruta_verdura"
+                    "category": "lacteos"
                   },
                   {
-                    "name": "Queso fresco",
-                    "quantity": "50 g",
-                    "category": "lacteos"
+                    "name": "Canela",
+                    "quantity": "1 pizca",
+                    "category": "otros"
                   }
                 ]
               },
               "cena": {
-                "dish": "Pizza casera de base integral con tomate natural, mozzarella, champiñones y rúcula",
+                "dish": "Wok de verduras con gambas y un huevo revuelto + 1 mandarina",
                 "ingredients": [
                   {
-                    "name": "Masa integral",
-                    "quantity": "1 base",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Mozzarella fresca",
-                    "quantity": "60 g",
-                    "category": "lacteos"
-                  },
-                  {
-                    "name": "Champiñones",
-                    "quantity": "80 g",
+                    "name": "Verduras variadas",
+                    "quantity": "150 g",
                     "category": "fruta_verdura"
                   },
                   {
-                    "name": "Rúcula",
-                    "quantity": "40 g",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              }
-            },
-            "domingo": {
-              "desayuno": {
-                "dish": "Tortitas caseras de avena y plátano con yogur natural",
-                "ingredients": [
-                  {
-                    "name": "Copos de avena",
-                    "quantity": "40 g",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Plátano",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
+                    "name": "Gambas",
+                    "quantity": "90 g",
+                    "category": "proteinas"
                   },
                   {
                     "name": "Huevos",
@@ -2061,17 +2045,39 @@
                     "category": "proteinas"
                   },
                   {
-                    "name": "Yogur natural",
+                    "name": "Mandarina",
                     "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              }
+            },
+            "sabado": {
+              "desayuno": {
+                "dish": "Tostada integral con queso fresco y pavo",
+                "ingredients": [
+                  {
+                    "name": "Pan integral",
+                    "quantity": "1 rebanada",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Queso fresco",
+                    "quantity": "35 g",
                     "category": "lacteos"
+                  },
+                  {
+                    "name": "Pechuga de pavo en lonchas",
+                    "quantity": "35 g",
+                    "category": "proteinas"
                   }
                 ]
               },
               "mediaManana": {
-                "dish": "Mandarina y almendras naturales",
+                "dish": "1 pera + almendras",
                 "ingredients": [
                   {
-                    "name": "Mandarina",
+                    "name": "Pera",
                     "quantity": "1 ud",
                     "category": "fruta_verdura"
                   },
@@ -2083,22 +2089,67 @@
                 ]
               },
               "comida": {
-                "dish": "Pollo al horno con patatas panadera y ensalada mediterránea",
+                "dish": "Bacalao con pisto de verduras casero y un poco de arroz integral + 1 kiwi",
                 "ingredients": [
                   {
-                    "name": "Pollo (muslo o pechuga)",
-                    "quantity": "140 g",
+                    "name": "Bacalao",
+                    "quantity": "130 g",
                     "category": "proteinas"
                   },
                   {
-                    "name": "Patata",
-                    "quantity": "1 mediana",
+                    "name": "Pisto de verduras",
+                    "quantity": "150 g",
                     "category": "fruta_verdura"
                   },
                   {
-                    "name": "Tomate",
+                    "name": "Arroz integral",
+                    "quantity": "50 g",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Kiwi",
                     "quantity": "1 ud",
                     "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "merienda": {
+                "dish": "1 plátano pequeño",
+                "ingredients": [
+                  {
+                    "name": "Plátano",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "cena": {
+                "dish": "Fajitas integrales caseras con pollo, pimiento, cebolla y yogur natural + ensalada",
+                "ingredients": [
+                  {
+                    "name": "Tortillas integrales",
+                    "quantity": "2 uds",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Pechuga de pollo",
+                    "quantity": "110 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Pimiento rojo",
+                    "quantity": "0.5 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Cebolla",
+                    "quantity": "0.5 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Yogur natural",
+                    "quantity": "0.5 ud",
+                    "category": "lacteos"
                   },
                   {
                     "name": "Lechuga / brotes verdes",
@@ -2106,32 +2157,94 @@
                     "category": "fruta_verdura"
                   }
                 ]
-              },
-              "merienda": {
-                "dish": "Pera y vaso de leche semidesnatada",
+              }
+            },
+            "domingo": {
+              "desayuno": {
+                "dish": "Yogur natural con avena y pera",
                 "ingredients": [
+                  {
+                    "name": "Yogur natural",
+                    "quantity": "1 ud",
+                    "category": "lacteos"
+                  },
+                  {
+                    "name": "Copos de avena",
+                    "quantity": "35 g",
+                    "category": "legumbres_cereales"
+                  },
                   {
                     "name": "Pera",
                     "quantity": "1 ud",
                     "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "mediaManana": {
+                "dish": "1 manzana",
+                "ingredients": [
+                  {
+                    "name": "Manzana",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "comida": {
+                "dish": "Fideuá de pescado y verduras (ración normal) + ensalada + 1 naranja",
+                "ingredients": [
+                  {
+                    "name": "Fideos para fideuá",
+                    "quantity": "75 g",
+                    "category": "legumbres_cereales"
                   },
                   {
-                    "name": "Leche semidesnatada",
-                    "quantity": "1 vaso",
-                    "category": "lacteos"
+                    "name": "Pescado blanco",
+                    "quantity": "120 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Verduras variadas",
+                    "quantity": "100 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Lechuga / brotes verdes",
+                    "quantity": "60 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Naranja",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "merienda": {
+                "dish": "Tostada integral con tomate y aceite",
+                "ingredients": [
+                  {
+                    "name": "Pan integral",
+                    "quantity": "1 rebanada",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Tomate",
+                    "quantity": "0.5 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Aceite de oliva virgen extra",
+                    "quantity": "1 cdta",
+                    "category": "otros"
                   }
                 ]
               },
               "cena": {
-                "dish": "Crema de calabacín y puerro + revuelto de champiñones con pan integral",
+                "dish": "Crema de calabacín + tortilla francesa de 2 huevos con champiñones + yogur natural",
                 "ingredients": [
                   {
                     "name": "Calabacín",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Puerro",
                     "quantity": "1 ud",
                     "category": "fruta_verdura"
                   },
@@ -2144,6 +2257,11 @@
                     "name": "Champiñones",
                     "quantity": "80 g",
                     "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Yogur natural",
+                    "quantity": "1 ud",
+                    "category": "lacteos"
                   }
                 ]
               }
@@ -2152,10 +2270,444 @@
         },
         {
           "weekNumber": 4,
+          "label": "Semana 4 (Días 22–28)",
           "days": {
             "lunes": {
               "desayuno": {
-                "dish": "Leche semidesnatada, tostada integral con aceite de oliva y mandarina",
+                "dish": "Leche + tostada integral con tomate y queso fresco",
+                "ingredients": [
+                  {
+                    "name": "Leche semidesnatada",
+                    "quantity": "1 vaso",
+                    "category": "lacteos"
+                  },
+                  {
+                    "name": "Pan integral",
+                    "quantity": "1 rebanada",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Tomate",
+                    "quantity": "0.5 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Queso fresco",
+                    "quantity": "35 g",
+                    "category": "lacteos"
+                  }
+                ]
+              },
+              "mediaManana": {
+                "dish": "1 naranja + nueces",
+                "ingredients": [
+                  {
+                    "name": "Naranja",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Nueces naturales",
+                    "quantity": "15 g",
+                    "category": "otros"
+                  }
+                ]
+              },
+              "comida": {
+                "dish": "Ensalada de alubias blancas, tomate, pepino, huevo duro y atún + 1 pera",
+                "ingredients": [
+                  {
+                    "name": "Alubias blancas cocidas",
+                    "quantity": "140 g",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Tomate",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Pepino",
+                    "quantity": "0.5 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Huevos",
+                    "quantity": "1 ud",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Atún al natural",
+                    "quantity": "1 lata",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Pera",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "merienda": {
+                "dish": "Yogur natural con kiwi troceado",
+                "ingredients": [
+                  {
+                    "name": "Yogur natural",
+                    "quantity": "1 ud",
+                    "category": "lacteos"
+                  },
+                  {
+                    "name": "Kiwi",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "cena": {
+                "dish": "Merluza al papillote con zanahoria y judías verdes + 1 mandarina",
+                "ingredients": [
+                  {
+                    "name": "Merluza",
+                    "quantity": "120 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Zanahoria",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Judías verdes",
+                    "quantity": "120 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Mandarina",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              }
+            },
+            "martes": {
+              "desayuno": {
+                "dish": "Yogur natural con avena y frutos rojos",
+                "ingredients": [
+                  {
+                    "name": "Yogur natural",
+                    "quantity": "1 ud",
+                    "category": "lacteos"
+                  },
+                  {
+                    "name": "Copos de avena",
+                    "quantity": "35 g",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Frutos rojos",
+                    "quantity": "60 g",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "mediaManana": {
+                "dish": "1 pera + almendras",
+                "ingredients": [
+                  {
+                    "name": "Pera",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Almendras naturales",
+                    "quantity": "15 g",
+                    "category": "otros"
+                  }
+                ]
+              },
+              "comida": {
+                "dish": "Contramuslo de pollo al horno (sin piel) con berenjena y patata asada + 1 manzana",
+                "ingredients": [
+                  {
+                    "name": "Contramuslo de pollo sin piel",
+                    "quantity": "130 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Berenjena",
+                    "quantity": "0.5 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Patata",
+                    "quantity": "1 mediana",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Manzana",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "merienda": {
+                "dish": "Tostada integral con aguacate",
+                "ingredients": [
+                  {
+                    "name": "Pan integral",
+                    "quantity": "1 rebanada",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Aguacate",
+                    "quantity": "0.5 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "cena": {
+                "dish": "Sopa juliana de verduras + pescado blanco a la plancha + yogur natural",
+                "ingredients": [
+                  {
+                    "name": "Verduras variadas",
+                    "quantity": "150 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Pescado blanco",
+                    "quantity": "120 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Yogur natural",
+                    "quantity": "1 ud",
+                    "category": "lacteos"
+                  }
+                ]
+              }
+            },
+            "miercoles": {
+              "desayuno": {
+                "dish": "Leche + tostada integral con pavo y tomate",
+                "ingredients": [
+                  {
+                    "name": "Leche semidesnatada",
+                    "quantity": "1 vaso",
+                    "category": "lacteos"
+                  },
+                  {
+                    "name": "Pan integral",
+                    "quantity": "1 rebanada",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Pechuga de pavo en lonchas",
+                    "quantity": "35 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Tomate",
+                    "quantity": "0.5 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "mediaManana": {
+                "dish": "Bocadillo integral pequeño de tomate y atún",
+                "ingredients": [
+                  {
+                    "name": "Pan integral",
+                    "quantity": "50 g",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Tomate",
+                    "quantity": "0.5 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Atún al natural",
+                    "quantity": "0.5 lata",
+                    "category": "proteinas"
+                  }
+                ]
+              },
+              "comida": {
+                "dish": "Lentejas con verduritas y 1 huevo cocido + ensalada + 1 kiwi",
+                "ingredients": [
+                  {
+                    "name": "Lentejas",
+                    "quantity": "80 g",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Verduras variadas",
+                    "quantity": "100 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Huevos",
+                    "quantity": "1 ud",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Lechuga / brotes verdes",
+                    "quantity": "60 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Kiwi",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "merienda": {
+                "dish": "1 mandarina + nueces",
+                "ingredients": [
+                  {
+                    "name": "Mandarina",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Nueces naturales",
+                    "quantity": "15 g",
+                    "category": "otros"
+                  }
+                ]
+              },
+              "cena": {
+                "dish": "Pulpo o calamares a la plancha con patata cocida y ensalada + 1 naranja",
+                "ingredients": [
+                  {
+                    "name": "Pulpo o calamares",
+                    "quantity": "130 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Patata",
+                    "quantity": "1 mediana",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Lechuga / brotes verdes",
+                    "quantity": "60 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Naranja",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              }
+            },
+            "jueves": {
+              "desayuno": {
+                "dish": "Yogur natural con avena y manzana",
+                "ingredients": [
+                  {
+                    "name": "Yogur natural",
+                    "quantity": "1 ud",
+                    "category": "lacteos"
+                  },
+                  {
+                    "name": "Copos de avena",
+                    "quantity": "35 g",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Manzana",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "mediaManana": {
+                "dish": "1 kiwi",
+                "ingredients": [
+                  {
+                    "name": "Kiwi",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "comida": {
+                "dish": "Espirales integrales con calabacín, champiñones y pavo + 1 naranja",
+                "ingredients": [
+                  {
+                    "name": "Espirales integrales",
+                    "quantity": "75 g",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Calabacín",
+                    "quantity": "0.5 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Champiñones",
+                    "quantity": "80 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Pechuga de pavo",
+                    "quantity": "110 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Naranja",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "merienda": {
+                "dish": "Hummus con palitos de zanahoria",
+                "ingredients": [
+                  {
+                    "name": "Hummus",
+                    "quantity": "40 g",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Zanahoria",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "cena": {
+                "dish": "Crema de calabaza + revuelto de 2 huevos con espárragos + yogur natural",
+                "ingredients": [
+                  {
+                    "name": "Calabaza",
+                    "quantity": "150 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Huevos",
+                    "quantity": "2 uds",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Espárragos verdes",
+                    "quantity": "80 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Yogur natural",
+                    "quantity": "1 ud",
+                    "category": "lacteos"
+                  }
+                ]
+              }
+            },
+            "viernes": {
+              "desayuno": {
+                "dish": "Leche + tostada integral con aceite y tomate",
                 "ingredients": [
                   {
                     "name": "Leche semidesnatada",
@@ -2173,14 +2725,14 @@
                     "category": "otros"
                   },
                   {
-                    "name": "Mandarina",
-                    "quantity": "1 ud",
+                    "name": "Tomate",
+                    "quantity": "0.5 ud",
                     "category": "fruta_verdura"
                   }
                 ]
               },
               "mediaManana": {
-                "dish": "Manzana entera y un puñadito de nueces",
+                "dish": "1 manzana + almendras",
                 "ingredients": [
                   {
                     "name": "Manzana",
@@ -2188,39 +2740,44 @@
                     "category": "fruta_verdura"
                   },
                   {
-                    "name": "Nueces naturales",
+                    "name": "Almendras naturales",
                     "quantity": "15 g",
                     "category": "otros"
                   }
                 ]
               },
               "comida": {
-                "dish": "Lentejas estofadas con verduras y ensalada de tomate",
+                "dish": "Potaje de garbanzos con acelgas y patata + ensalada + 1 pera",
                 "ingredients": [
                   {
-                    "name": "Lentejas",
-                    "quantity": "80 g",
+                    "name": "Garbanzos cocidos",
+                    "quantity": "150 g",
                     "category": "legumbres_cereales"
                   },
                   {
-                    "name": "Zanahoria",
-                    "quantity": "1 ud",
+                    "name": "Acelgas",
+                    "quantity": "100 g",
                     "category": "fruta_verdura"
                   },
                   {
-                    "name": "Calabacín",
-                    "quantity": "0.5 ud",
+                    "name": "Patata",
+                    "quantity": "1 pequeña",
                     "category": "fruta_verdura"
                   },
                   {
-                    "name": "Tomate",
+                    "name": "Lechuga / brotes verdes",
+                    "quantity": "60 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Pera",
                     "quantity": "1 ud",
                     "category": "fruta_verdura"
                   }
                 ]
               },
               "merienda": {
-                "dish": "Yogur natural sin azúcar con plátano",
+                "dish": "Yogur natural con plátano",
                 "ingredients": [
                   {
                     "name": "Yogur natural",
@@ -2235,29 +2792,141 @@
                 ]
               },
               "cena": {
-                "dish": "Merluza a la plancha con brócoli al vapor y patata cocida",
+                "dish": "Emperador o pez espada a la plancha con ensalada completa + 1 kiwi",
                 "ingredients": [
                   {
-                    "name": "Merluza",
-                    "quantity": "120 g",
+                    "name": "Emperador o pez espada",
+                    "quantity": "130 g",
                     "category": "proteinas"
                   },
                   {
-                    "name": "Brócoli",
-                    "quantity": "100 g",
+                    "name": "Lechuga / brotes verdes",
+                    "quantity": "80 g",
                     "category": "fruta_verdura"
                   },
                   {
-                    "name": "Patata",
-                    "quantity": "1 mediana",
+                    "name": "Tomate",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Kiwi",
+                    "quantity": "1 ud",
                     "category": "fruta_verdura"
                   }
                 ]
               }
             },
-            "martes": {
+            "sabado": {
               "desayuno": {
-                "dish": "Yogur natural con copos de avena y fresas o kiwi",
+                "dish": "Tostada integral con queso fresco y pera",
+                "ingredients": [
+                  {
+                    "name": "Pan integral",
+                    "quantity": "1 rebanada",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Queso fresco",
+                    "quantity": "40 g",
+                    "category": "lacteos"
+                  },
+                  {
+                    "name": "Pera",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "mediaManana": {
+                "dish": "1 mandarina",
+                "ingredients": [
+                  {
+                    "name": "Mandarina",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "comida": {
+                "dish": "Quinoa o arroz integral con pollo al curry suave y verduras + 1 manzana",
+                "ingredients": [
+                  {
+                    "name": "Quinoa o arroz integral",
+                    "quantity": "75 g",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Pechuga de pollo",
+                    "quantity": "120 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Verduras variadas",
+                    "quantity": "120 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Curry suave",
+                    "quantity": "1 pizca",
+                    "category": "otros"
+                  },
+                  {
+                    "name": "Manzana",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              },
+              "merienda": {
+                "dish": "1 naranja + avellanas",
+                "ingredients": [
+                  {
+                    "name": "Naranja",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Avellanas naturales",
+                    "quantity": "15 g",
+                    "category": "otros"
+                  }
+                ]
+              },
+              "cena": {
+                "dish": "Tostas de pan integral con tomate, atún y queso fresco gratinado + ensalada",
+                "ingredients": [
+                  {
+                    "name": "Pan integral",
+                    "quantity": "2 rebanadas",
+                    "category": "legumbres_cereales"
+                  },
+                  {
+                    "name": "Tomate",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Atún al natural",
+                    "quantity": "1 lata",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Queso fresco",
+                    "quantity": "50 g",
+                    "category": "lacteos"
+                  },
+                  {
+                    "name": "Lechuga / brotes verdes",
+                    "quantity": "60 g",
+                    "category": "fruta_verdura"
+                  }
+                ]
+              }
+            },
+            "domingo": {
+              "desayuno": {
+                "dish": "Yogur natural con avena y kiwi",
                 "ingredients": [
                   {
                     "name": "Yogur natural",
@@ -2277,134 +2946,32 @@
                 ]
               },
               "mediaManana": {
-                "dish": "Bocadillo pequeño integral de queso fresco y tomate",
-                "ingredients": [
-                  {
-                    "name": "Pan integral",
-                    "quantity": "50 g",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Queso fresco",
-                    "quantity": "40 g",
-                    "category": "lacteos"
-                  },
-                  {
-                    "name": "Tomate",
-                    "quantity": "0.5 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "comida": {
-                "dish": "Pechuga de pollo a la plancha con arroz integral y pimientos asados",
-                "ingredients": [
-                  {
-                    "name": "Pechuga de pollo",
-                    "quantity": "120 g",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Arroz integral",
-                    "quantity": "70 g",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Pimiento rojo",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "merienda": {
-                "dish": "Pera entera y almendras naturales",
+                "dish": "1 pera",
                 "ingredients": [
                   {
                     "name": "Pera",
                     "quantity": "1 ud",
                     "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Almendras naturales",
-                    "quantity": "15 g",
-                    "category": "otros"
-                  }
-                ]
-              },
-              "cena": {
-                "dish": "Crema de calabaza y tortilla francesa de 2 huevos con espinacas",
-                "ingredients": [
-                  {
-                    "name": "Calabaza",
-                    "quantity": "150 g",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Huevos",
-                    "quantity": "2 uds",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Espinacas frescas",
-                    "quantity": "60 g",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              }
-            },
-            "miercoles": {
-              "desayuno": {
-                "dish": "Leche semidesnatada con pan integral con tomate triturado y AOVE",
-                "ingredients": [
-                  {
-                    "name": "Leche semidesnatada",
-                    "quantity": "1 vaso",
-                    "category": "lacteos"
-                  },
-                  {
-                    "name": "Pan integral",
-                    "quantity": "1 rebanada",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Tomate",
-                    "quantity": "0.5 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Aceite de oliva virgen extra",
-                    "quantity": "1 cdta",
-                    "category": "otros"
-                  }
-                ]
-              },
-              "mediaManana": {
-                "dish": "Plátano y un vaso de agua",
-                "ingredients": [
-                  {
-                    "name": "Plátano",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
                   }
                 ]
               },
               "comida": {
-                "dish": "Garbanzos con espinacas y huevo duro + naranja de postre",
+                "dish": "Conejo o pollo al ajillo (con poco aceite) con verduras y ensalada + 1 naranja",
                 "ingredients": [
                   {
-                    "name": "Garbanzos cocidos",
-                    "quantity": "150 g",
-                    "category": "legumbres_cereales"
+                    "name": "Conejo o pollo",
+                    "quantity": "130 g",
+                    "category": "proteinas"
                   },
                   {
-                    "name": "Espinacas frescas",
-                    "quantity": "80 g",
+                    "name": "Verduras variadas",
+                    "quantity": "120 g",
                     "category": "fruta_verdura"
                   },
                   {
-                    "name": "Huevos",
-                    "quantity": "1 ud",
-                    "category": "proteinas"
+                    "name": "Lechuga / brotes verdes",
+                    "quantity": "60 g",
+                    "category": "fruta_verdura"
                   },
                   {
                     "name": "Naranja",
@@ -2414,48 +2981,54 @@
                 ]
               },
               "merienda": {
-                "dish": "Queso fresco batido con arándanos",
+                "dish": "Tostada integral con hummus",
                 "ingredients": [
                   {
-                    "name": "Queso fresco batido",
-                    "quantity": "120 g",
-                    "category": "lacteos"
+                    "name": "Pan integral",
+                    "quantity": "1 rebanada",
+                    "category": "legumbres_cereales"
                   },
                   {
-                    "name": "Arándanos",
-                    "quantity": "50 g",
-                    "category": "fruta_verdura"
+                    "name": "Hummus",
+                    "quantity": "40 g",
+                    "category": "legumbres_cereales"
                   }
                 ]
               },
               "cena": {
-                "dish": "Salmón al horno con calabacín y zanahoria salteada",
+                "dish": "Puré de verduras verdes + filete de pavo a la plancha + yogur natural",
                 "ingredients": [
                   {
-                    "name": "Salmón",
+                    "name": "Verduras verdes",
+                    "quantity": "180 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Pechuga de pavo",
                     "quantity": "120 g",
                     "category": "proteinas"
                   },
                   {
-                    "name": "Calabacín",
+                    "name": "Yogur natural",
                     "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Zanahoria",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
+                    "category": "lacteos"
                   }
                 ]
               }
-            },
-            "jueves": {
+            }
+          }
+        },
+        {
+          "weekNumber": 5,
+          "label": "Cierre del mes (Días 29–30)",
+          "days": {
+            "lunes": {
               "desayuno": {
-                "dish": "Kéfir o yogur natural con pan integral con aguacate y mandarina",
+                "dish": "Leche + tostada integral con aguacate y pavo",
                 "ingredients": [
                   {
-                    "name": "Yogur natural",
-                    "quantity": "1 ud",
+                    "name": "Leche semidesnatada",
+                    "quantity": "1 vaso",
                     "category": "lacteos"
                   },
                   {
@@ -2469,14 +3042,14 @@
                     "category": "fruta_verdura"
                   },
                   {
-                    "name": "Mandarina",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
+                    "name": "Pechuga de pavo en lonchas",
+                    "quantity": "35 g",
+                    "category": "proteinas"
                   }
                 ]
               },
               "mediaManana": {
-                "dish": "Manzana y palitos de zanahoria",
+                "dish": "1 manzana + nueces",
                 "ingredients": [
                   {
                     "name": "Manzana",
@@ -2484,49 +3057,69 @@
                     "category": "fruta_verdura"
                   },
                   {
-                    "name": "Zanahoria",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
+                    "name": "Nueces naturales",
+                    "quantity": "15 g",
+                    "category": "otros"
                   }
                 ]
               },
               "comida": {
-                "dish": "Pasta integral con salsa de tomate casera, atún natural y ensalada verde",
+                "dish": "Alubias pintas estofadas con arroz integral y pimiento + ensalada + 1 kiwi",
                 "ingredients": [
                   {
-                    "name": "Pasta integral",
-                    "quantity": "75 g",
+                    "name": "Alubias pintas cocidas",
+                    "quantity": "140 g",
                     "category": "legumbres_cereales"
                   },
                   {
-                    "name": "Tomate natural triturado",
-                    "quantity": "100 g",
-                    "category": "fruta_verdura"
+                    "name": "Arroz integral",
+                    "quantity": "40 g",
+                    "category": "legumbres_cereales"
                   },
                   {
-                    "name": "Atún al natural",
-                    "quantity": "1 lata",
-                    "category": "proteinas"
+                    "name": "Pimiento rojo",
+                    "quantity": "0.5 ud",
+                    "category": "fruta_verdura"
                   },
                   {
                     "name": "Lechuga / brotes verdes",
                     "quantity": "60 g",
                     "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Kiwi",
+                    "quantity": "1 ud",
+                    "category": "fruta_verdura"
                   }
                 ]
               },
               "merienda": {
-                "dish": "Tostada integral con hummus y fruta de temporada",
+                "dish": "Yogur natural con canela",
                 "ingredients": [
                   {
-                    "name": "Pan integral",
-                    "quantity": "1 rebanada",
-                    "category": "legumbres_cereales"
+                    "name": "Yogur natural",
+                    "quantity": "1 ud",
+                    "category": "lacteos"
                   },
                   {
-                    "name": "Hummus",
-                    "quantity": "40 g",
-                    "category": "legumbres_cereales"
+                    "name": "Canela",
+                    "quantity": "1 pizca",
+                    "category": "otros"
+                  }
+                ]
+              },
+              "cena": {
+                "dish": "Salmón a la plancha con brócoli al vapor + 1 pera",
+                "ingredients": [
+                  {
+                    "name": "Salmón",
+                    "quantity": "120 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Brócoli",
+                    "quantity": "120 g",
+                    "category": "fruta_verdura"
                   },
                   {
                     "name": "Pera",
@@ -2534,35 +3127,15 @@
                     "category": "fruta_verdura"
                   }
                 ]
-              },
-              "cena": {
-                "dish": "Pavo a la plancha con judías verdes salteadas y patata al vapor",
-                "ingredients": [
-                  {
-                    "name": "Pechuga de pavo",
-                    "quantity": "120 g",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Judías verdes",
-                    "quantity": "120 g",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Patata",
-                    "quantity": "1 mediana",
-                    "category": "fruta_verdura"
-                  }
-                ]
               }
             },
-            "viernes": {
+            "martes": {
               "desayuno": {
-                "dish": "Leche semidesnatada, gachas de avena con canela y manzana",
+                "dish": "Yogur natural con avena y manzana",
                 "ingredients": [
                   {
-                    "name": "Leche semidesnatada",
-                    "quantity": "1 vaso",
+                    "name": "Yogur natural",
+                    "quantity": "1 ud",
                     "category": "lacteos"
                   },
                   {
@@ -2578,209 +3151,10 @@
                 ]
               },
               "mediaManana": {
-                "dish": "Kiwi y un puñadito de nueces",
-                "ingredients": [
-                  {
-                    "name": "Kiwi",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Nueces naturales",
-                    "quantity": "15 g",
-                    "category": "otros"
-                  }
-                ]
-              },
-              "comida": {
-                "dish": "Alubias blancas con verduras y ensalada de pepino y tomate",
-                "ingredients": [
-                  {
-                    "name": "Alubias blancas cocidas",
-                    "quantity": "150 g",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Pepino",
-                    "quantity": "0.5 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Tomate",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "merienda": {
-                "dish": "Yogur natural con plátano y semillas de chía",
-                "ingredients": [
-                  {
-                    "name": "Yogur natural",
-                    "quantity": "1 ud",
-                    "category": "lacteos"
-                  },
-                  {
-                    "name": "Plátano",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "cena": {
-                "dish": "Lubina o dorada al horno con espárragos verdes y boniato",
-                "ingredients": [
-                  {
-                    "name": "Lubina o dorada",
-                    "quantity": "130 g",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Espárragos verdes",
-                    "quantity": "100 g",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Boniato",
-                    "quantity": "120 g",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              }
-            },
-            "sabado": {
-              "desayuno": {
-                "dish": "Tostada integral con huevo revuelto, tomate cherry y leche",
-                "ingredients": [
-                  {
-                    "name": "Pan integral",
-                    "quantity": "1 rebanada",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Huevos",
-                    "quantity": "1 ud",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Tomate cherry",
-                    "quantity": "6 uds",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Leche semidesnatada",
-                    "quantity": "1 vaso",
-                    "category": "lacteos"
-                  }
-                ]
-              },
-              "mediaManana": {
-                "dish": "Naranja entera",
+                "dish": "1 naranja + almendras",
                 "ingredients": [
                   {
                     "name": "Naranja",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "comida": {
-                "dish": "Arroz caldoso con verduras y calamares o pollo + ensalada",
-                "ingredients": [
-                  {
-                    "name": "Arroz",
-                    "quantity": "75 g",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Calamares",
-                    "quantity": "120 g",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Pimiento verde",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Lechuga / brotes verdes",
-                    "quantity": "60 g",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              },
-              "merienda": {
-                "dish": "Fruta variada (manzana y fresas) con queso fresco",
-                "ingredients": [
-                  {
-                    "name": "Manzana",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Queso fresco",
-                    "quantity": "50 g",
-                    "category": "lacteos"
-                  }
-                ]
-              },
-              "cena": {
-                "dish": "Pizza casera de base integral con tomate natural, mozzarella, champiñones y rúcula",
-                "ingredients": [
-                  {
-                    "name": "Masa integral",
-                    "quantity": "1 base",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Mozzarella fresca",
-                    "quantity": "60 g",
-                    "category": "lacteos"
-                  },
-                  {
-                    "name": "Champiñones",
-                    "quantity": "80 g",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Rúcula",
-                    "quantity": "40 g",
-                    "category": "fruta_verdura"
-                  }
-                ]
-              }
-            },
-            "domingo": {
-              "desayuno": {
-                "dish": "Tortitas caseras de avena y plátano con yogur natural",
-                "ingredients": [
-                  {
-                    "name": "Copos de avena",
-                    "quantity": "40 g",
-                    "category": "legumbres_cereales"
-                  },
-                  {
-                    "name": "Plátano",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Huevos",
-                    "quantity": "1 ud",
-                    "category": "proteinas"
-                  },
-                  {
-                    "name": "Yogur natural",
-                    "quantity": "1 ud",
-                    "category": "lacteos"
-                  }
-                ]
-              },
-              "mediaManana": {
-                "dish": "Mandarina y almendras naturales",
-                "ingredients": [
-                  {
-                    "name": "Mandarina",
                     "quantity": "1 ud",
                     "category": "fruta_verdura"
                   },
@@ -2792,12 +3166,17 @@
                 ]
               },
               "comida": {
-                "dish": "Pollo al horno con patatas panadera y ensalada mediterránea",
+                "dish": "Pollo a la plancha con ensalada variada y patata asada + 1 pera",
                 "ingredients": [
                   {
-                    "name": "Pollo (muslo o pechuga)",
-                    "quantity": "140 g",
+                    "name": "Pechuga de pollo",
+                    "quantity": "120 g",
                     "category": "proteinas"
+                  },
+                  {
+                    "name": "Lechuga / brotes verdes",
+                    "quantity": "80 g",
+                    "category": "fruta_verdura"
                   },
                   {
                     "name": "Patata",
@@ -2805,54 +3184,59 @@
                     "category": "fruta_verdura"
                   },
                   {
-                    "name": "Tomate",
+                    "name": "Pera",
                     "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Lechuga / brotes verdes",
-                    "quantity": "60 g",
                     "category": "fruta_verdura"
                   }
                 ]
               },
               "merienda": {
-                "dish": "Pera y vaso de leche semidesnatada",
+                "dish": "Tostada integral con queso fresco y tomate",
                 "ingredients": [
                   {
-                    "name": "Pera",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
+                    "name": "Pan integral",
+                    "quantity": "1 rebanada",
+                    "category": "legumbres_cereales"
                   },
                   {
-                    "name": "Leche semidesnatada",
-                    "quantity": "1 vaso",
+                    "name": "Queso fresco",
+                    "quantity": "40 g",
                     "category": "lacteos"
+                  },
+                  {
+                    "name": "Tomate",
+                    "quantity": "0.5 ud",
+                    "category": "fruta_verdura"
                   }
                 ]
               },
               "cena": {
-                "dish": "Crema de calabacín y puerro + revuelto de champiñones con pan integral",
+                "dish": "Tortilla de 2 huevos con espinacas y gambas + ensalada + yogur natural",
                 "ingredients": [
-                  {
-                    "name": "Calabacín",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
-                  {
-                    "name": "Puerro",
-                    "quantity": "1 ud",
-                    "category": "fruta_verdura"
-                  },
                   {
                     "name": "Huevos",
                     "quantity": "2 uds",
                     "category": "proteinas"
                   },
                   {
-                    "name": "Champiñones",
-                    "quantity": "80 g",
+                    "name": "Espinacas frescas",
+                    "quantity": "70 g",
                     "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Gambas",
+                    "quantity": "70 g",
+                    "category": "proteinas"
+                  },
+                  {
+                    "name": "Lechuga / brotes verdes",
+                    "quantity": "60 g",
+                    "category": "fruta_verdura"
+                  },
+                  {
+                    "name": "Yogur natural",
+                    "quantity": "1 ud",
+                    "category": "lacteos"
                   }
                 ]
               }
@@ -3052,5 +3436,6 @@
       "loggedBy": "Javier",
       "loggedAt": "2026-12-19T10:05:37.985Z"
     }
-  ]
+  ],
+  "sportLogs": []
 }
