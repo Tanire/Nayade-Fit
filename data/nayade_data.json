@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1",
   "meta": {
-    "lastUpdatedAt": "2026-12-29T20:06:52.157Z",
+    "lastUpdatedAt": "2026-12-29T20:07:25.138Z",
     "lastUpdatedBy": "Verónica",
     "appVersion": "0.02.05"
   },
@@ -21,7 +21,7 @@
     "2026-12": {
       "title": "Menú Variado 30 Días (2026-12)",
       "updatedBy": "Verónica",
-      "updatedAt": "2026-12-29T20:06:52.155Z",
+      "updatedAt": "2026-12-29T20:06:54.649Z",
       "weeks": [
         {
           "weekNumber": 1,
@@ -3445,6 +3445,26 @@
         "notes": "",
         "loggedBy": "Javier",
         "loggedAt": "2026-12-23T16:58:42.361Z"
+      }
+    },
+    "2026-12-29": {
+      "desayuno": {
+        "followedMenu": true,
+        "plannedDish": "tostada con mantequilla y pavo",
+        "actualFood": "tostada con mantequilla y pavo",
+        "evaluation": {
+          "level": "green",
+          "label": "Muy equilibrado",
+          "emoji": "🟢",
+          "score": 100,
+          "feedback": "¡Genial! Cumplió el menú saludable previsto con alimentos de calidad.",
+          "tags": [
+            "proteina_calidad"
+          ]
+        },
+        "notes": "",
+        "loggedBy": "Verónica",
+        "loggedAt": "2026-12-29T20:07:25.138Z"
       }
     }
   },
