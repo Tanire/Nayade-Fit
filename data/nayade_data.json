@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1",
   "meta": {
-    "lastUpdatedAt": "2026-12-29T20:02:39.289Z",
+    "lastUpdatedAt": "2026-12-29T20:03:28.478Z",
     "lastUpdatedBy": "Verónica",
     "appVersion": "0.02.05"
   },
@@ -3506,6 +3506,25 @@
       "notes": "Patinete por el circuito ( pendientes)",
       "loggedBy": "Verónica",
       "loggedAt": "2026-12-29T20:02:39.289Z"
+    },
+    {
+      "id": "sp_1798574608478",
+      "date": "2026-12-28",
+      "activityKey": "patines",
+      "activityName": "Patines / Patinete",
+      "durationMin": 60,
+      "intensity": "moderate",
+      "caloriesEst": 251,
+      "points": 66,
+      "evaluation": {
+        "level": "green",
+        "emoji": "🟢",
+        "label": "¡Súper activa!",
+        "feedback": "Gran sesión de Patines / Patinete (60 min). Suma 66 puntos de movimiento y ayuda a cumplir el objetivo diario de 60 min."
+      },
+      "notes": "Patinete por el circuito ( pendientes)",
+      "loggedBy": "Verónica",
+      "loggedAt": "2026-12-29T20:03:28.478Z"
     }
   ]
 }
