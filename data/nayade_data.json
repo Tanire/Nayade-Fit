@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1",
   "meta": {
-    "lastUpdatedAt": "2026-12-29T20:07:25.138Z",
+    "lastUpdatedAt": "2026-12-29T20:08:50.829Z",
     "lastUpdatedBy": "Verónica",
     "appVersion": "0.02.05"
   },
@@ -3465,6 +3465,24 @@
         "notes": "",
         "loggedBy": "Verónica",
         "loggedAt": "2026-12-29T20:07:25.138Z"
+      },
+      "comida": {
+        "followedMenu": false,
+        "plannedDish": "Alubias pintas estofadas con arroz integral y pimiento + ensalada + 1 kiwi",
+        "actualFood": "Arroz a la cubana con huevo cocido",
+        "evaluation": {
+          "level": "green",
+          "label": "Muy equilibrado",
+          "emoji": "🟢",
+          "score": 80,
+          "feedback": "¡Muy buena elección! Combina alimentos frescos y equilibrados para su crecimiento.",
+          "tags": [
+            "proteina_calidad"
+          ]
+        },
+        "notes": "",
+        "loggedBy": "Verónica",
+        "loggedAt": "2026-12-29T20:08:50.829Z"
       }
     }
   },
