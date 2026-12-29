@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1",
   "meta": {
-    "lastUpdatedAt": "2026-12-29T20:11:42.832Z",
+    "lastUpdatedAt": "2026-12-29T20:12:54.291Z",
     "lastUpdatedBy": "Verónica",
     "appVersion": "0.02.05"
   },
@@ -3538,6 +3538,24 @@
         "notes": "",
         "loggedBy": "Verónica",
         "loggedAt": "2026-12-29T20:11:42.832Z"
+      },
+      "comida": {
+        "followedMenu": false,
+        "plannedDish": "Conejo o pollo al ajillo (con poco aceite) con verduras y ensalada + 1 naranja",
+        "actualFood": "Garbanzos",
+        "evaluation": {
+          "level": "green",
+          "label": "Muy equilibrado",
+          "emoji": "🟢",
+          "score": 80,
+          "feedback": "¡Muy buena elección! Combina alimentos frescos y equilibrados para su crecimiento.",
+          "tags": [
+            "proteina_calidad"
+          ]
+        },
+        "notes": "",
+        "loggedBy": "Verónica",
+        "loggedAt": "2026-12-29T20:12:54.291Z"
       }
     }
   },
