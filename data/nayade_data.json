@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1",
   "meta": {
-    "lastUpdatedAt": "2026-12-29T20:10:23.617Z",
+    "lastUpdatedAt": "2026-12-29T20:11:42.832Z",
     "lastUpdatedBy": "Verónica",
     "appVersion": "0.02.05"
   },
@@ -3518,6 +3518,26 @@
         "notes": "",
         "loggedBy": "Verónica",
         "loggedAt": "2026-12-29T20:10:23.617Z"
+      }
+    },
+    "2026-12-28": {
+      "cena": {
+        "followedMenu": false,
+        "plannedDish": "Puré de verduras verdes + filete de pavo a la plancha + yogur natural",
+        "actualFood": "Sopa de fideos con garbanzos jamón  y huevo cocido",
+        "evaluation": {
+          "level": "green",
+          "label": "Muy equilibrado",
+          "emoji": "🟢",
+          "score": 80,
+          "feedback": "¡Muy buena elección! Combina alimentos frescos y equilibrados para su crecimiento.",
+          "tags": [
+            "proteina_calidad"
+          ]
+        },
+        "notes": "",
+        "loggedBy": "Verónica",
+        "loggedAt": "2026-12-29T20:11:42.832Z"
       }
     }
   },
