@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1",
   "meta": {
-    "lastUpdatedAt": "2026-12-29T20:09:32.697Z",
+    "lastUpdatedAt": "2026-12-29T20:10:23.617Z",
     "lastUpdatedBy": "Verónica",
     "appVersion": "0.02.05"
   },
@@ -3499,6 +3499,25 @@
         "notes": "",
         "loggedBy": "Verónica",
         "loggedAt": "2026-12-29T20:09:32.697Z"
+      },
+      "cena": {
+        "followedMenu": false,
+        "plannedDish": "Salmón a la plancha con brócoli al vapor + 1 pera",
+        "actualFood": "Sopa de fideos con caldo de pollo y verduras",
+        "evaluation": {
+          "level": "green",
+          "label": "Muy equilibrado",
+          "emoji": "🟢",
+          "score": 100,
+          "feedback": "¡Muy buena elección! Combina alimentos frescos y equilibrados para su crecimiento.",
+          "tags": [
+            "verdura",
+            "proteina_calidad"
+          ]
+        },
+        "notes": "",
+        "loggedBy": "Verónica",
+        "loggedAt": "2026-12-29T20:10:23.617Z"
       }
     }
   },
