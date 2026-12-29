@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1",
   "meta": {
-    "lastUpdatedAt": "2026-12-29T20:08:50.829Z",
+    "lastUpdatedAt": "2026-12-29T20:09:32.697Z",
     "lastUpdatedBy": "Verónica",
     "appVersion": "0.02.05"
   },
@@ -3483,6 +3483,22 @@
         "notes": "",
         "loggedBy": "Verónica",
         "loggedAt": "2026-12-29T20:08:50.829Z"
+      },
+      "merienda": {
+        "followedMenu": false,
+        "plannedDish": "Yogur natural con canela",
+        "actualFood": "Bol cereales",
+        "evaluation": {
+          "level": "yellow",
+          "label": "Aceptable",
+          "emoji": "🟡",
+          "score": 62,
+          "feedback": "Opción aceptable. Añadir una ración de fruta entera o verdura fresca la haría aún más completa.",
+          "tags": []
+        },
+        "notes": "",
+        "loggedBy": "Verónica",
+        "loggedAt": "2026-12-29T20:09:32.697Z"
       }
     }
   },
