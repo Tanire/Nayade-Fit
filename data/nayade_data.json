@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.1",
   "meta": {
-    "lastUpdatedAt": "2026-12-29T20:12:54.291Z",
-    "lastUpdatedBy": "Verónica",
+    "lastUpdatedAt": "2027-01-01T16:48:00.535Z",
+    "lastUpdatedBy": "Javier",
     "appVersion": "0.02.05"
   },
   "profile": {
@@ -3568,15 +3568,6 @@
       "notes": "Medición inicial",
       "loggedBy": "Javier",
       "loggedAt": "2026-12-19T10:05:37.985Z"
-    },
-    {
-      "id": "gr_1798193217944",
-      "date": "2026-12-24",
-      "weightKg": 48.2,
-      "heightCm": 142,
-      "notes": "",
-      "loggedBy": "Javier",
-      "loggedAt": "2026-12-25T10:06:57.944Z"
     }
   ],
   "sportLogs": [
