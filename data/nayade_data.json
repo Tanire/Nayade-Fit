@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.1",
   "meta": {
-    "lastUpdatedAt": "2027-01-01T16:49:55.345Z",
-    "lastUpdatedBy": "Javier",
+    "lastUpdatedAt": "2027-01-01T18:10:47.778Z",
+    "lastUpdatedBy": "Verónica",
     "appVersion": "0.02.05"
   },
   "profile": {
@@ -3655,6 +3655,25 @@
       "notes": "Correr con su hermana",
       "loggedBy": "Verónica",
       "loggedAt": "2026-12-29T20:05:07.093Z"
+    },
+    {
+      "id": "sp_1798827047778",
+      "date": "2027-01-01",
+      "activityKey": "gimnasia",
+      "activityName": "Gimnasia / Flexibilidad",
+      "durationMin": 60,
+      "intensity": "low",
+      "caloriesEst": 158,
+      "points": 48,
+      "evaluation": {
+        "level": "green",
+        "emoji": "🟢",
+        "label": "¡Súper activa!",
+        "feedback": "Gran sesión de Gimnasia / Flexibilidad (60 min). Suma 48 puntos de movimiento y ayuda a cumplir el objetivo diario de 60 min."
+      },
+      "notes": "",
+      "loggedBy": "Verónica",
+      "loggedAt": "2027-01-01T18:10:47.778Z"
     }
   ]
 }
