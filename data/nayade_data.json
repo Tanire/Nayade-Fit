@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1",
   "meta": {
-    "lastUpdatedAt": "2027-01-01T16:49:10.943Z",
+    "lastUpdatedAt": "2027-01-01T16:49:36.697Z",
     "lastUpdatedBy": "Javier",
     "appVersion": "0.02.05"
   },
@@ -3560,15 +3560,6 @@
     }
   },
   "growthRecords": [
-    {
-      "id": "gr_20261219",
-      "date": "2026-12-19",
-      "weightKg": 49,
-      "heightCm": 142,
-      "notes": "Medición inicial",
-      "loggedBy": "Javier",
-      "loggedAt": "2026-12-19T10:05:37.985Z"
-    },
     {
       "id": "gr_1798822150943",
       "date": "2026-12-24",
