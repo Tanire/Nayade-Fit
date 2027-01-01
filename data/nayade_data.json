@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1",
   "meta": {
-    "lastUpdatedAt": "2027-01-01T16:49:36.697Z",
+    "lastUpdatedAt": "2027-01-01T16:49:55.345Z",
     "lastUpdatedBy": "Javier",
     "appVersion": "0.02.05"
   },
@@ -3568,6 +3568,15 @@
       "notes": "",
       "loggedBy": "Javier",
       "loggedAt": "2027-01-01T16:49:10.943Z"
+    },
+    {
+      "id": "gr_1798822195345",
+      "date": "2026-12-19",
+      "weightKg": 49.7,
+      "heightCm": 142,
+      "notes": "",
+      "loggedBy": "Javier",
+      "loggedAt": "2027-01-01T16:49:55.345Z"
     }
   ],
   "sportLogs": [
